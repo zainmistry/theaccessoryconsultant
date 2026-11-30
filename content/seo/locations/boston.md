@@ -52,4 +52,4 @@ MOQ starts from 50 units per design, and typical CAD-to-delivery is about 18 day
 ### Do you sign NDAs?
 NDAs are offered for private label and OEM programs.
 
-See our [US hub page](/custom-jewelry-manufacturer-usa), [manufacturing services](/services), our [custom rings manufacturing page](/custom-ring-manufacturer), and nearby guides for [New York](/custom-jewelry-manufacturer/new-york) and [Providence](/custom-jewelry-manufacturer/providence). **Ready to brief us?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub page](/custom-jewelry-manufacturer-usa), [manufacturing services](/services), our [custom rings manufacturing page](/custom-ring-manufacturer), and nearby guides for [New York](/custom-jewelry-manufacturer/new-york) and [Providence](/custom-jewelry-manufacturer/providence). **Ready to brief us?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

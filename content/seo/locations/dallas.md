@@ -57,4 +57,4 @@ NDAs are offered for private label and OEM programs.
 ### Can you ship to my Fort Worth warehouse?
 Yes, tell us the address in your brief and we will quote shipping to it.
 
-More: our [US hub page](/custom-jewelry-manufacturer-usa) (and our [Texas guide](/custom-jewelry-manufacturer/texas)), [services](/services), and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Prepping for market?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+More: our [US hub page](/custom-jewelry-manufacturer-usa) (and our [Texas guide](/custom-jewelry-manufacturer/texas)), [services](/services), and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Prepping for market?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

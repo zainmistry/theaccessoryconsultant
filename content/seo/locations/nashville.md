@@ -49,4 +49,4 @@ Typical CAD-to-delivery is about 18 days, plus shipping time to Nashville.
 ### Can you keep an unreleased design private?
 NDAs are offered for private label and OEM programs.
 
-See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), our [private label guide](/blogs/private-label-jewelry-manufacturer-for-us-brands), and guides for [Atlanta](/custom-jewelry-manufacturer/atlanta) and [Charlotte](/custom-jewelry-manufacturer/charlotte). **Ready to make merch people keep?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), our [private label guide](/blogs/private-label-jewelry-manufacturer-for-us-brands), and guides for [Atlanta](/custom-jewelry-manufacturer/atlanta) and [Charlotte](/custom-jewelry-manufacturer/charlotte). **Ready to make merch people keep?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

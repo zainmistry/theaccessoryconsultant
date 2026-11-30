@@ -3,7 +3,7 @@
 
 **Content note for parent:** Existing case studies and blog content stay; these pillars add on top. Light mentions only where useful. Ready for approval before publish.
 
-**Confirmed facts used throughout:** Mumbai factory; US brands/D2C/wholesale focus; MOQ from 50; ~18-day CAD-to-delivery; NDAs for private label/OEM; phone +91 9152727387; email info@theaccessoryconsultant.com; CAD→sample→production; materials solid gold / gold filled / vermeil / plated / silver / stainless; stones available.
+**Confirmed facts used throughout:** Mumbai factory; US brands/D2C/wholesale focus; MOQ from 50; ~18-day CAD-to-delivery; NDAs for private label/OEM; phone +91 99879 11330; email info@theaccessoryconsultant.com; CAD→sample→production; materials solid gold / gold filled / vermeil / plated / silver / stainless; stones available.
 
 ---
 
@@ -142,7 +142,7 @@ Factories quote faster when the brief is complete. A useful first package includ
 - **Shipping country / delivery destination** (e.g. United States—city/state or port preference if known)  
 - Company and contact details  
 
-Submit structured requests via [Get a quote](/get-quote), or contact **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit structured requests via [Get a quote](/get-quote), or contact **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 After you submit, we review and reply with questions or next steps. That reply starts alignment—it is not an automatic production slot. Once scope, materials, quantities, and samples are agreed, production follows CAD → sample → production. Shipping arrangements follow once destination and method are clear. We do not invent duties, tariffs, free-US-shipping claims, prices, or named-client proof points in copy.
 
@@ -171,7 +171,7 @@ If you are evaluating a private label jewelry manufacturer for a US brand launch
 - See [Process](/process)  
 - Browse [Jewelry](/jewelry) categories as needed  
 - Submit [Get a quote](/get-quote)  
-- Call **+91 9152727387** or email **info@theaccessoryconsultant.com**
+- Call **+91 99879 11330** or email **info@theaccessoryconsultant.com**
 
 No invented promises—just a clear private-label path from brief to manufactured product, with MOQ from 50, typical CAD-to-delivery around 18 days, NDAs available when you need them, and Mumbai as the factory behind the program.
 
@@ -322,7 +322,7 @@ Confidentiality and IP are related but not identical. An NDA limits disclosure. 
 - Shipping destination  
 - Contact details  
 
-Submit via [Get a quote](/get-quote), or reach **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit via [Get a quote](/get-quote), or reach **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 We review and reply with questions or next steps. Alignment comes before production slots. Duties, tariffs, and transit times are not invented in marketing copy; they are discussed against your actual destination and method when known.
 
@@ -351,7 +351,7 @@ If you are choosing between OEM and ODM for a US line—or you already know whic
 - [Process](/process)  
 - [Jewelry](/jewelry)  
 - [Get a quote](/get-quote)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 Clear model, clear specs, clear sample approval—then production in Mumbai with MOQ from 50 and typical CAD-to-delivery around 18 days.
 
@@ -474,7 +474,7 @@ Include:
 - **Shipping country / delivery destination** (United States—city/state or port preference if known)  
 - Company contact  
 
-Use [Get a quote](/get-quote) or contact **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Use [Get a quote](/get-quote) or contact **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 We reply with questions or next steps after review. No automatic production slot on submit. No invented prices, duties, or free-shipping claims in this guide—those topics belong to a real quote against your brief and destination.
 
@@ -510,7 +510,7 @@ Practical habits that work for US startups:
 - **Confirm what “done” means** for CAD and for samples before asking for production dates.  
 - **Put shipping destination in the first RFQ** so logistics questions do not appear as a surprise after goods are ready.
 
-Phone and email both work for early questions: **+91 9152727387** and **info@theaccessoryconsultant.com**. Structured RFQs still belong on [Get a quote](/get-quote) so designs, quantities, and destination travel together.
+Phone and email both work for early questions: **+91 99879 11330** and **info@theaccessoryconsultant.com**. Structured RFQs still belong on [Get a quote](/get-quote) so designs, quantities, and destination travel together.
 
 Low MOQ does not mean low process. The same CAD → sample → production path that larger brands use is what protects a 50-unit run—because a remake at low MOQ still burns cash and calendar you cannot spare. Our [jewelry product development](/blogs/jewelry-product-development) guide walks through each stage in detail.
 
@@ -570,7 +570,7 @@ If you are planning a first capsule or a lean restock, send what you have: desig
 - [Process](/process)  
 - [Jewelry](/jewelry)  
 - [Get a quote](/get-quote)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 Low MOQ from 50, typical CAD-to-delivery around 18 days, NDAs available for private label and OEM when needed—manufactured in Mumbai for US-facing brands that want factory output without factory overhead.
 
@@ -720,7 +720,7 @@ A strong first brief includes:
 - Shipping country / delivery destination  
 - Contact details  
 
-Submit through [Get a quote](/get-quote) or contact **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit through [Get a quote](/get-quote) or contact **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 We review and propose next steps. CAD work proceeds toward sampling and production—not endless rendering cycles without a commercial path.
 
@@ -749,7 +749,7 @@ If your US brand development is stuck between concept and product—or you have 
 - [Process](/process)  
 - [Jewelry](/jewelry)  
 - [Get a quote](/get-quote)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 CAD with a production backbone—not renders without a factory—so brand development becomes inventory you can sell and restock.
 

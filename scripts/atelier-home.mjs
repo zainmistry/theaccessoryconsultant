@@ -23,7 +23,7 @@ export const HOME_FAQ = [
  ],
  [
   "How do I get a quote?",
-  "Use the quote form at theaccessoryconsultant.com/get-quote, email info@theaccessoryconsultant.com, or call +91 9152727387."
+  "Use the quote form at theaccessoryconsultant.com/get-quote, email info@theaccessoryconsultant.com, or call +91 99879 11330."
  ]
 ];
 
@@ -287,7 +287,7 @@ export function homeInnerHtml() {
       </section>
       <footer class="at-wrap at-end">
         <span>Factory in Mumbai, Maharashtra, India</span>
-        <span><a href="tel:+919152727387">+91 9152727387</a></span>
+        <span><a href="tel:+919987911330">+91 99879 11330</a></span>
         <span><a href="mailto:info@theaccessoryconsultant.com">info@theaccessoryconsultant.com</a></span>
       </footer>
     </div>`;
@@ -373,6 +373,6 @@ export function homeSeoContentHtml() {
         <h3>Where is your factory?</h3>
         <p>Our factory is in Mumbai, India. We manufacture for US brands, D2C labels, and wholesale buyers.</p>
         <h3>How do I get a quote?</h3>
-        <p>Use the <a href="/get-quote">quote form</a>, email <a href="mailto:info@theaccessoryconsultant.com">info@theaccessoryconsultant.com</a>, or call <a href="tel:+919152727387">+91 9152727387</a>. Our <a href="/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us">RFQ guide</a> lists what to include.</p>
+        <p>Use the <a href="/get-quote">quote form</a>, email <a href="mailto:info@theaccessoryconsultant.com">info@theaccessoryconsultant.com</a>, or call <a href="tel:+919987911330">+91 99879 11330</a>. Our <a href="/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us">RFQ guide</a> lists what to include.</p>
       </div></section>`;
 }

@@ -90,4 +90,4 @@ NDAs are offered for private label and OEM programs.
 
 ## Build your bridal line
 
-Send your designs, stone plan and size run. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387). See our full [manufacturing services](/services) and our [custom ring manufacturer](/custom-ring-manufacturer) page.
+Send your designs, stone plan and size run. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). See our full [manufacturing services](/services) and our [custom ring manufacturer](/custom-ring-manufacturer) page.

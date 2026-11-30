@@ -62,4 +62,4 @@ About 18 days for a typical program. Shipping time to Las Vegas is separate.
 ### Do you sign NDAs?
 Yes, NDAs are offered for private label and OEM programs.
 
-More: our [US hub page](/custom-jewelry-manufacturer-usa), [services](/services) and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Planning for show season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+More: our [US hub page](/custom-jewelry-manufacturer-usa), [services](/services) and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Planning for show season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

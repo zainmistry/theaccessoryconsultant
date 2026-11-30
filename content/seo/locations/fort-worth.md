@@ -50,4 +50,4 @@ About 18 days from CAD to delivery, plus shipping time.
 ### Do you sign NDAs for house brands?
 NDAs are offered for private label and OEM programs.
 
-Explore our [Texas page](/custom-jewelry-manufacturer/texas), [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and our [sterling silver page](/sterling-silver-jewelry-manufacturer). **Ready to saddle up a house line?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Explore our [Texas page](/custom-jewelry-manufacturer/texas), [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and our [sterling silver page](/sterling-silver-jewelry-manufacturer). **Ready to saddle up a house line?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

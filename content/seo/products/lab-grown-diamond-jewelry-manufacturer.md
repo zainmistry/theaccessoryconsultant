@@ -95,4 +95,4 @@ NDAs are offered for private label and OEM programs.
 
 ## Start your lab-grown collection
 
-Send designs and a stone plan. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387). Review our [manufacturing services](/services).
+Send designs and a stone plan. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). Review our [manufacturing services](/services).

@@ -55,4 +55,4 @@ Tell us the delivery address in your brief, whether that is your studio or a 3PL
 
 ## Next steps
 
-Start with our [US hub page](/custom-jewelry-manufacturer-usa), browse our [services](/services), or read our [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). When you are ready, [request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Start with our [US hub page](/custom-jewelry-manufacturer-usa), browse our [services](/services), or read our [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). When you are ready, [request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

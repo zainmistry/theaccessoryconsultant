@@ -55,4 +55,4 @@ About 18 days from CAD to delivery, plus shipping time.
 ### Which diamonds do you offer?
 Natural and lab-grown diamonds are both options.
 
-See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Denver](/custom-jewelry-manufacturer/denver) and [Las Vegas](/custom-jewelry-manufacturer/las-vegas). **Ready to plan the next catalogue?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Denver](/custom-jewelry-manufacturer/denver) and [Las Vegas](/custom-jewelry-manufacturer/las-vegas). **Ready to plan the next catalogue?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

@@ -132,4 +132,4 @@ CAD, casting and finishing are done at our factory in Mumbai, India. We do not h
 ### Do you publish earring prices or certifications?
 No. We do not publish prices, plating thickness or certifications. Those are confirmed in your quote when they apply to the order.
 
-**Ready to launch your earring line?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+**Ready to launch your earring line?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

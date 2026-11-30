@@ -116,4 +116,4 @@ CAD, casting and finishing are done at our factory in Mumbai. We do not have a U
 ### Do you publish band prices or certifications?
 No. We do not publish prices, stone grades or certifications. Those are confirmed in your quote when they apply to the order.
 
-**Ready to stock a house band?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+**Ready to stock a house band?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

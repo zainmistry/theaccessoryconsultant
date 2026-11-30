@@ -51,4 +51,4 @@ About 18 days from CAD to delivery, plus shipping time to El Paso.
 ### Do you make religious jewelry?
 Yes, to your designs and approved artwork.
 
-See our [Texas page](/custom-jewelry-manufacturer/texas), [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Phoenix](/custom-jewelry-manufacturer/phoenix) and [San Antonio](/custom-jewelry-manufacturer/san-antonio). **Ready to stock your own line?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [Texas page](/custom-jewelry-manufacturer/texas), [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Phoenix](/custom-jewelry-manufacturer/phoenix) and [San Antonio](/custom-jewelry-manufacturer/san-antonio). **Ready to stock your own line?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

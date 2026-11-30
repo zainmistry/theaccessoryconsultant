@@ -3,7 +3,7 @@
 
 **Content note for parent:** Existing case studies and blog content stay; these pillars add on top. Light mentions only where useful. Ready for approval before publish.
 
-**Confirmed facts used throughout:** Mumbai factory; US brands/D2C/wholesale focus; MOQ from 50; ~18-day CAD-to-delivery; NDAs for private label/OEM; phone +91 9152727387; email info@theaccessoryconsultant.com; CAD→sample→production; materials solid gold / gold filled / vermeil / plated / silver / stainless; stones available.
+**Confirmed facts used throughout:** Mumbai factory; US brands/D2C/wholesale focus; MOQ from 50; ~18-day CAD-to-delivery; NDAs for private label/OEM; phone +91 99879 11330; email info@theaccessoryconsultant.com; CAD→sample→production; materials solid gold / gold filled / vermeil / plated / silver / stainless; stones available.
 
 ---
 
@@ -144,7 +144,7 @@ Factories quote faster when the brief is complete. A useful first package includ
 - **Shipping country / delivery destination** (e.g. United States—city/state or port preference if known)  
 - Company and contact details  
 
-Submit structured requests via [Get a quote](/get-quote), or contact **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit structured requests via [Get a quote](/get-quote), or contact **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 After you submit, we review and reply with questions or next steps. That reply starts alignment—it is not an automatic production slot. Once scope, materials, quantities, and samples are agreed, production follows CAD → sample → production. Shipping arrangements follow once destination and method are clear. We do not invent duties, tariffs, free-US-shipping claims, micron numbers, prices, or named-client proof points in copy.
 
@@ -172,7 +172,7 @@ If you are evaluating a gold vermeil manufacturer for a US brand launch, private
 - Explore [Gold vermeil](/jewelry/gold-vermeil) and [Jewelry](/jewelry)  
 - See [Services](/services) and [Process](/process)  
 - Submit [Get a quote](/get-quote)  
-- Call **+91 9152727387** or email **info@theaccessoryconsultant.com**
+- Call **+91 99879 11330** or email **info@theaccessoryconsultant.com**
 
 No invented micron promises—just a clear manufacturing path from brief to manufactured vermeil product, with MOQ from 50, typical CAD-to-delivery around 18 days, NDAs available when you need them, and Mumbai as the factory behind the program.
 
@@ -312,7 +312,7 @@ A strong D2C RFQ package includes:
 - **Shipping country / delivery destination**  
 - Company and contact details  
 
-Submit via [Get a quote](/get-quote) or contact **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit via [Get a quote](/get-quote) or contact **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 We review and reply with questions or next steps—not an automatic production slot. Shipping, duties, and transit are discussed against real destination and method; we do not invent those numbers in copy.
 
@@ -340,7 +340,7 @@ If you are planning a gold filled capsule or restock for a US D2C line, send des
 - [Gold filled](/jewelry/gold-filled) · [Jewelry](/jewelry)  
 - [Services](/services) · [Process](/process)  
 - [Get a quote](/get-quote)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 MOQ from 50, typical CAD-to-delivery around 18 days, NDAs available for private label and OEM when needed—gold filled manufacturing from Mumbai for US D2C brands that need factory output without invented specs.
 
@@ -492,7 +492,7 @@ Include as much as you have:
 - **Shipping country / US delivery destination**  
 - Company and contact details  
 
-Submit through [Get a quote](/get-quote) or contact **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit through [Get a quote](/get-quote) or contact **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 We reply with questions or next steps. Alignment comes before production slots.
 
@@ -526,7 +526,7 @@ Habits that work for US D2C operators:
 - **Confirm what “final” means** for CAD and for samples before asking for production dates.  
 - **Put shipping destination in the first RFQ** so logistics questions do not appear after goods are ready.
 
-Phone and email both work for early questions: **+91 9152727387** and **info@theaccessoryconsultant.com**. Structured RFQs still belong on [Get a quote](/get-quote) so designs, quantities, and destination travel together.
+Phone and email both work for early questions: **+91 99879 11330** and **info@theaccessoryconsultant.com**. Structured RFQs still belong on [Get a quote](/get-quote) so designs, quantities, and destination travel together.
 
 D2C speed culture can push teams to skip sampling. Resist that on first factory orders. A remake after ads are live costs more than one deliberate sample round—especially at MOQ from 50, where cash is already allocated carefully.
 
@@ -551,7 +551,7 @@ If you are evaluating a jewelry manufacturer for a US D2C brand—first capsule,
 
 - [Services](/services) · [Process](/process) · [Jewelry](/jewelry)  
 - [Get a quote](/get-quote)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 Factory manufacturing shaped for D2C realities: clear MOQs, sampling discipline, optional NDAs, and Mumbai production behind your US storefront—without invented SLAs or micron claims.
 
@@ -698,7 +698,7 @@ A useful package includes:
 - **Shipping country / delivery destination**  
 - Contact details  
 
-Submit via [Get a quote](/get-quote) or **+91 9152727387** / **info@theaccessoryconsultant.com**.
+Submit via [Get a quote](/get-quote) or **+91 99879 11330** / **info@theaccessoryconsultant.com**.
 
 We review and reply with next steps. Duties, tariffs, and transit depend on route—we do not invent them here. Prices are quoted against briefs, not published as generic lists in this article.
 
@@ -755,7 +755,7 @@ If you are building or restocking a US brand collection in solid gold, silver, o
 - [Solid gold](/jewelry/solid-gold) · [Silver](/jewelry/silver) · [Jewelry](/jewelry)  
 - [Services](/services) · [Process](/process)  
 - [Get a quote](/get-quote)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 Custom manufacturing for collections that need precious clarity—solid gold and silver from Mumbai, without invented certifications, microns, or shipping promises.
 
@@ -875,13 +875,13 @@ This lets logistics be discussed against your actual route. We do **not** invent
 - Decision owner for design and for commercial terms  
 - Phone / email for follow-up  
 
-Our contacts for questions: **+91 9152727387** and **info@theaccessoryconsultant.com**. Structured RFQs still belong on [Get a quote](/get-quote).
+Our contacts for questions: **+91 99879 11330** and **info@theaccessoryconsultant.com**. Structured RFQs still belong on [Get a quote](/get-quote).
 
 ## How to submit: preferred path
 
 1. Gather the checklist items you have (even partial).  
 2. Submit through [Get a quote](/get-quote).  
-3. Or email **info@theaccessoryconsultant.com** / call **+91 9152727387** with the same packet if you need a preliminary conversation.  
+3. Or email **info@theaccessoryconsultant.com** / call **+91 99879 11330** with the same packet if you need a preliminary conversation.  
 
 Structured forms help designs, quantities, and destination travel together—reducing lost threads across time zones.
 
@@ -970,7 +970,7 @@ These narratives work because they name **model**, **materials**, **quantities**
 
 ## How quotes relate to [Get a quote](/get-quote) fields
 
-Use the on-site form as the system of record even if you also hop on a call. Forms reduce lost attachments and missing destination fields. If you spoke by phone at **+91 9152727387**, still submit the checklist through [Get a quote](/get-quote) or email **info@theaccessoryconsultant.com** so the brief is written.
+Use the on-site form as the system of record even if you also hop on a call. Forms reduce lost attachments and missing destination fields. If you spoke by phone at **+91 99879 11330**, still submit the checklist through [Get a quote](/get-quote) or email **info@theaccessoryconsultant.com** so the brief is written.
 
 If something in your channel requires specific documentation, list it as a requirement for feasibility—not as a demand that marketing pages invent certifications. We will discuss what can be supported against your brief.
 
@@ -994,7 +994,7 @@ Ready to request a jewelry manufacturing quote for a US-facing program? Assemble
 
 - Primary CTA: [Get a quote](/get-quote)  
 - [Services](/services) · [Process](/process) · [Jewelry](/jewelry)  
-- **+91 9152727387** · **info@theaccessoryconsultant.com**
+- **+91 99879 11330** · **info@theaccessoryconsultant.com**
 
 Clear briefs get clearer quotes. Share what you have—designs, materials, quantities, confidentiality needs, and where goods should go—and we will reply with feasibility notes and next steps toward sampling and production.
 

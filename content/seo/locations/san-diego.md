@@ -53,4 +53,4 @@ About 18 days from CAD to delivery, plus shipping time to San Diego.
 ### Can you ship to my fulfilment centre?
 Yes. Give us the address in your brief.
 
-Explore the [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Los Angeles](/custom-jewelry-manufacturer/los-angeles) and [Honolulu](/custom-jewelry-manufacturer/honolulu). **Ready to launch?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Explore the [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Los Angeles](/custom-jewelry-manufacturer/los-angeles) and [Honolulu](/custom-jewelry-manufacturer/honolulu). **Ready to launch?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

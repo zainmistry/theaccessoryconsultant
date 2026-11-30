@@ -57,4 +57,4 @@ Typical CAD-to-delivery is about 18 days. Shipping to San Francisco is separate.
 ### Will you sign an NDA for an unreleased product?
 NDAs are offered for private label and OEM programs.
 
-See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services) and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Ready to run your first batch?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services) and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Ready to run your first batch?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

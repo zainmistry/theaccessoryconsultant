@@ -21,8 +21,8 @@ const root = path.join(__dirname, "..");
 
 const ORIGIN = "https://theaccessoryconsultant.com";
 const BRAND = "The Accessory Consultant";
-const PHONE_DISPLAY = "+91 9152727387";
-const PHONE_E164 = "+919152727387";
+const PHONE_DISPLAY = "+91 99879 11330";
+const PHONE_E164 = "+919987911330";
 const EMAIL = "info@theaccessoryconsultant.com";
 const OG_IMAGE_PATH = "/assets/iStock-183380736_1759216721542-QZqdr2bG.jpg";
 const OG_IMAGE_ALT = "Jewelry artisans at work in Mumbai";

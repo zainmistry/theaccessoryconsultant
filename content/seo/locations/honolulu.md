@@ -55,4 +55,4 @@ From 50 units per design.
 ### How long does it take?
 About 18 days from CAD to delivery, plus shipping time to Hawaii.
 
-See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [San Diego](/custom-jewelry-manufacturer/san-diego) and [Los Angeles](/custom-jewelry-manufacturer/los-angeles). **Ready for your island collection?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [San Diego](/custom-jewelry-manufacturer/san-diego) and [Los Angeles](/custom-jewelry-manufacturer/los-angeles). **Ready for your island collection?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

@@ -133,7 +133,7 @@ for (const [name, html] of [
   if (!html.includes("og:title")) fail(`${name} missing og:title`);
   if (!html.includes("twitter:card")) fail(`${name} missing twitter card`);
   if (!html.includes('application/ld+json')) fail(`${name} missing JSON-LD`);
-  if (!html.includes("+919152727387")) fail(`${name} JSON-LD missing phone`);
+  if (!html.includes("+919987911330")) fail(`${name} JSON-LD missing phone`);
   if (!html.includes("info@theaccessoryconsultant.com")) fail(`${name} missing email`);
   if (!html.includes("50 units per design")) fail(`${name} missing confirmed MOQ`);
   if (!html.includes("About 18 days")) fail(`${name} missing confirmed turnaround`);
@@ -151,7 +151,7 @@ const homeTitle = home.match(/<title>([^<]+)<\/title>/)[1];
 const aboutTitle = about.match(/<title>([^<]+)<\/title>/)[1];
 if (homeTitle === aboutTitle) fail("homepage and about share a title");
 if (!about.includes('href="https://theaccessoryconsultant.com/about"')) fail("about canonical is wrong");
-if (!contact.includes("+91 9152727387")) fail("contact shell missing display phone");
+if (!contact.includes("+91 99879 11330")) fail("contact shell missing display phone");
 if (contact.includes("jewelcraft") || contact.includes("123 456 7890")) fail("contact shell still has placeholders");
 if (!blog.includes("noindex, follow")) fail("templated blog post should be noindex, follow");
 if (blog.includes('content="index, follow"')) fail("blog post marked indexable");
@@ -178,7 +178,7 @@ if (servicesRoot < 0 || servicesArticle < servicesRoot) fail("approved services 
 
 if (!quote.includes("Request a Custom Jewelry Manufacturing Quote")) fail("get-quote is missing the approved headline");
 if (!quote.includes("Shipping country / delivery destination")) fail("get-quote is missing the RFQ checklist");
-if (!quote.includes("+91 9152727387")) fail("get-quote is missing the phone number");
+if (!quote.includes("+91 99879 11330")) fail("get-quote is missing the phone number");
 if (!quote.includes('type="module"')) fail("get-quote page dropped the quote form SPA");
 if (quote.includes("streetAddress")) fail("get-quote invented a street address");
 

@@ -52,4 +52,4 @@ Typical CAD-to-delivery is about 18 days, with shipping time to Atlanta confirme
 ### Can I see a sample before paying for production?
 Every program includes a physical sample for your approval before production. Ask about terms when you request a quote.
 
-Visit our [US hub](/custom-jewelry-manufacturer-usa) and [services](/services), or read the [private label guide](/blogs/private-label-jewelry-manufacturer-for-us-brands). **Ready to build your line?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Visit our [US hub](/custom-jewelry-manufacturer-usa) and [services](/services), or read the [private label guide](/blogs/private-label-jewelry-manufacturer-for-us-brands). **Ready to build your line?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

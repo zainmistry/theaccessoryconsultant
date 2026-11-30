@@ -80,4 +80,4 @@ Typical CAD-to-delivery is about 18 days. Shipping time to New York is separate,
 ### Will you sign an NDA before I share designs?
 Yes. NDAs are offered for private label and OEM programs.
 
-**Planning a New York launch?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+**Planning a New York launch?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

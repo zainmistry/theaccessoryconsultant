@@ -56,4 +56,4 @@ Reorders follow the same process against your approved sample, with typical CAD-
 ### Do you offer NDAs?
 NDAs are offered for private label and OEM programs.
 
-Also see our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Dallas](/custom-jewelry-manufacturer/dallas), [Houston](/custom-jewelry-manufacturer/houston) and [San Antonio](/custom-jewelry-manufacturer/san-antonio). **Have your next drop planned?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Also see our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Dallas](/custom-jewelry-manufacturer/dallas), [Houston](/custom-jewelry-manufacturer/houston) and [San Antonio](/custom-jewelry-manufacturer/san-antonio). **Have your next drop planned?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

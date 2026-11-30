@@ -122,6 +122,6 @@ Typical CAD-to-delivery is about 18 days. International shipping time to the US 
 Yes. NDAs are offered for private label and OEM programs, before you share design files.
 
 ### How do I get a quote?
-Use the quote form at /get-quote, email info@theaccessoryconsultant.com or call +91 9152727387.
+Use the quote form at /get-quote, email info@theaccessoryconsultant.com or call +91 99879 11330.
 
-**Ready to brief a collection?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+**Ready to brief a collection?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

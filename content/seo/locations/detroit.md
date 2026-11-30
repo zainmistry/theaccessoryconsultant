@@ -55,4 +55,4 @@ About 18 days from CAD to delivery, plus shipping time to Detroit.
 ### Can I turn my apparel graphics into jewelry?
 Often, yes. Send the artwork and we will advise what translates into metal.
 
-See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Chicago](/custom-jewelry-manufacturer/chicago) and [Minneapolis](/custom-jewelry-manufacturer/minneapolis). **Ready to build?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Chicago](/custom-jewelry-manufacturer/chicago) and [Minneapolis](/custom-jewelry-manufacturer/minneapolis). **Ready to build?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

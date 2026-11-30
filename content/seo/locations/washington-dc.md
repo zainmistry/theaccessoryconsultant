@@ -61,4 +61,4 @@ About 18 days from CAD to delivery, plus shipping time to DC.
 ### Do you sign NDAs?
 NDAs are offered for private label and OEM programs.
 
-More: our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and nearby guides for [Philadelphia](/custom-jewelry-manufacturer/philadelphia) and [New York](/custom-jewelry-manufacturer/new-york). **Have a commission in mind?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+More: our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and nearby guides for [Philadelphia](/custom-jewelry-manufacturer/philadelphia) and [New York](/custom-jewelry-manufacturer/new-york). **Have a commission in mind?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

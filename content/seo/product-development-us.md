@@ -120,7 +120,7 @@ Development means sharing unreleased designs. NDAs are offered for private label
 4. Name your delivery destination so shipping can be scoped separately.
 5. Ask for an NDA if the designs are confidential.
 
-Send it through [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com), or call [+91 9152727387](tel:+919152727387). Our [RFQ guide](/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us) explains what to include. You can also see how other programs ran in our [case studies](/case-studies).
+Send it through [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com), or call [+91 99879 11330](tel:+919987911330). Our [RFQ guide](/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us) explains what to include. You can also see how other programs ran in our [case studies](/case-studies).
 
 ## Jewelry product development FAQ
 

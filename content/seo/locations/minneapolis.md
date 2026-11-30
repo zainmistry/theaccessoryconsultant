@@ -51,4 +51,4 @@ About 18 days from CAD to delivery, plus shipping time.
 ### Do you sign NDAs?
 NDAs are offered for private label and OEM programs.
 
-Related: [US hub](/custom-jewelry-manufacturer-usa), [services](/services), our [sterling silver page](/sterling-silver-jewelry-manufacturer), and guides for [Chicago](/custom-jewelry-manufacturer/chicago) and [Detroit](/custom-jewelry-manufacturer/detroit). **Ready to send a spec?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Related: [US hub](/custom-jewelry-manufacturer-usa), [services](/services), our [sterling silver page](/sterling-silver-jewelry-manufacturer), and guides for [Chicago](/custom-jewelry-manufacturer/chicago) and [Detroit](/custom-jewelry-manufacturer/detroit). **Ready to send a spec?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

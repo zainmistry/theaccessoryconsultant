@@ -23,7 +23,7 @@ Mumbai is one of the world's major jewelry-making cities, and our team works acr
 
 ## Remote production from Houston: what each step looks like
 
-**Talk first.** Many Houston store owners prefer a call to a form. Call [+91 9152727387](tel:+919152727387) or email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) with photos of what you want made. Houston is on Central time, about ten and a half to eleven and a half hours behind Mumbai.
+**Talk first.** Many Houston store owners prefer a call to a form. Call [+91 99879 11330](tel:+919987911330) or email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) with photos of what you want made. Houston is on Central time, about ten and a half to eleven and a half hours behind Mumbai.
 
 **Agree the program.** We confirm styles, quantities, material and stones. MOQ starts from 50 units per design. For private label and OEM programs, NDAs are offered before you share designs.
 

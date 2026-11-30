@@ -55,4 +55,4 @@ About 18 days, plus shipping time to Denver.
 ### Do you sign NDAs for unreleased products?
 NDAs are offered for private label and OEM programs.
 
-Related: [US hub](/custom-jewelry-manufacturer-usa), [services](/services), our [low MOQ guide](/blogs/low-moq-jewelry-manufacturer-for-us-startups), and the [Salt Lake City](/custom-jewelry-manufacturer/salt-lake-city) guide. **Ready for next season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Related: [US hub](/custom-jewelry-manufacturer-usa), [services](/services), our [low MOQ guide](/blogs/low-moq-jewelry-manufacturer-for-us-startups), and the [Salt Lake City](/custom-jewelry-manufacturer/salt-lake-city) guide. **Ready for next season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

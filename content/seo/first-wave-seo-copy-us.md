@@ -129,7 +129,7 @@ Use the [Get a quote](/get-quote) form, or contact us by phone or email with you
 Ready to discuss a private-label, OEM, custom, or ODM program?
 
 - **Get a quote:** [Get a quote](/get-quote)  
-- **Phone:** +91 9152727387  
+- **Phone:** +91 99879 11330  
 - **Email:** info@theaccessoryconsultant.com  
 
 Share your designs or references, preferred materials, target quantities, timeline, and where you need goods delivered (e.g. US). We will review your brief and reply with next steps.
@@ -174,7 +174,7 @@ Mumbai custom jewelry manufacturer · US brands, wholesalers, retailers, D2C & i
 ### Alternate contact
 Prefer to talk first?
 
-- **Phone:** +91 9152727387  
+- **Phone:** +91 99879 11330  
 - **Email:** info@theaccessoryconsultant.com  
 
 Use the form above for structured RFQs, or reach out directly with files, quantities, and shipping country attached.
@@ -338,7 +338,7 @@ Factories quote faster and more accurately when the brief is complete. A useful 
 - **Shipping country / delivery destination** (e.g. United States—city/state or port preference if known)  
 - Company contact details  
 
-You can submit structured requests via [Get a quote](/get-quote). If you prefer direct contact: **+91 9152727387** or **info@theaccessoryconsultant.com**.
+You can submit structured requests via [Get a quote](/get-quote). If you prefer direct contact: **+91 99879 11330** or **info@theaccessoryconsultant.com**.
 
 After you submit, we review the brief and reply with questions or next steps. That reply is the start of alignment—not an automatic production slot. Once scope, materials, quantities, and samples are agreed, production follows the CAD → sample → production path. Shipping arrangements follow once destination and method are clear; we do not invent duties, tariffs, or free-US-shipping claims in marketing copy.
 
@@ -370,7 +370,7 @@ If you are evaluating a custom jewelry manufacturer in India for a US brand laun
 - Explore [Services](/services)  
 - See [Process](/process)  
 - Submit [Get a quote](/get-quote)  
-- Call **+91 9152727387** or email **info@theaccessoryconsultant.com**
+- Call **+91 99879 11330** or email **info@theaccessoryconsultant.com**
 
 No invented promises—just a clear path from brief to manufactured product, with MOQ from 50, typical CAD-to-delivery around 18 days, NDAs available for private label and OEM when you need them, and Mumbai as the factory location behind the program.
 

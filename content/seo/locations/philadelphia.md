@@ -48,4 +48,4 @@ About 18 days from CAD to delivery for a typical program, plus shipping time to 
 ### Will my signature design stay confidential?
 NDAs are offered for private label and OEM programs.
 
-Related: our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [New Jersey](/custom-jewelry-manufacturer/new-jersey) and [New York](/custom-jewelry-manufacturer/new-york). **Planning your next bridal range?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Related: our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [New Jersey](/custom-jewelry-manufacturer/new-jersey) and [New York](/custom-jewelry-manufacturer/new-york). **Planning your next bridal range?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

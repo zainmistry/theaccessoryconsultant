@@ -55,4 +55,4 @@ Reorders are produced against the same approved sample.
 ### How long does production take?
 About 18 days from CAD to delivery, plus shipping time to Orlando.
 
-Visit our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Miami](/custom-jewelry-manufacturer/miami) and [Atlanta](/custom-jewelry-manufacturer/atlanta). **Stocking up for the next season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Visit our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Miami](/custom-jewelry-manufacturer/miami) and [Atlanta](/custom-jewelry-manufacturer/atlanta). **Stocking up for the next season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

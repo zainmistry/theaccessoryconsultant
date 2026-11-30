@@ -1,13 +1,13 @@
 /**
  * Patches compiled SPA copy that this deploy repo cannot regenerate.
- * Contact truth: +91 9152727387, info@theaccessoryconsultant.com.
+ * Contact truth: +91 99879 11330, info@theaccessoryconsultant.com.
  * Owner-confirmed offer: MOQ from 50 units per design, about 18-day
  * CAD-to-delivery, NDAs for private label and OEM.
  * Case-study highlights are left unchanged.
  */
 (function () {
   var PHONE_FROM = "+91 (0) 123 456 7890";
-  var PHONE_TO = "+91 9152727387";
+  var PHONE_TO = "+91 99879 11330";
   var EMAIL_FROM = "info@jewelcraft.com";
   var EMAIL_TO = "info@theaccessoryconsultant.com";
 

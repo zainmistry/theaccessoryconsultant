@@ -51,4 +51,4 @@ Raise the specific claim in your brief and we will discuss what can be documente
 ### How long does it take?
 About 18 days from CAD to delivery, plus shipping time to Portland.
 
-See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Seattle](/custom-jewelry-manufacturer/seattle) and [San Francisco](/custom-jewelry-manufacturer/san-francisco). **Outgrowing your bench?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+See our [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Seattle](/custom-jewelry-manufacturer/seattle) and [San Francisco](/custom-jewelry-manufacturer/san-francisco). **Outgrowing your bench?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

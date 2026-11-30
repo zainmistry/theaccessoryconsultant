@@ -54,4 +54,4 @@ About 18 days from CAD to delivery, plus shipping time.
 ### Do you sign NDAs?
 NDAs are offered for private label and OEM programs.
 
-More: our [Texas page](/custom-jewelry-manufacturer/texas), [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Austin](/custom-jewelry-manufacturer/austin) and [McAllen and the Rio Grande Valley](/custom-jewelry-manufacturer/mcallen). **Planning for the next celebration season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+More: our [Texas page](/custom-jewelry-manufacturer/texas), [US hub](/custom-jewelry-manufacturer-usa), [services](/services), and guides for [Austin](/custom-jewelry-manufacturer/austin) and [McAllen and the Rio Grande Valley](/custom-jewelry-manufacturer/mcallen). **Planning for the next celebration season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

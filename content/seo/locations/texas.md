@@ -59,4 +59,4 @@ Shipping is separate from the factory timeline and is confirmed once the method 
 ### Do you sign NDAs?
 NDAs are offered for private label and OEM programs.
 
-Back to the [US hub](/custom-jewelry-manufacturer-usa) or view our [services](/services). **Building a Texas brand?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 9152727387](tel:+919152727387).
+Back to the [US hub](/custom-jewelry-manufacturer-usa) or view our [services](/services). **Building a Texas brand?** [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).
