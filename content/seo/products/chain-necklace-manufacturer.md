@@ -17,7 +17,7 @@ The terms that apply to every necklace program:
 
 **Pendant necklaces.** Initial, charm, coin, medallion and stone pendants. The pendant is your brand's design; we build it in CAD and pair it with a chain that suits its weight.
 
-**Layering chains.** Fine chains sold alone or as layering sets, often in two or three lengths. Consistency across lengths matters when customers combine them.
+**Layering chains.** Fine chains sold alone or as layering sets, often in two or three lengths. Consistency across lengths matters when customers combine them. For matching chain, tennis and charm bracelets, see our [custom bracelet manufacturer](/custom-bracelet-manufacturer) page.
 
 **Statement necklaces.** Collars, multi-strand designs and stone-heavy pieces for fashion collections.
 

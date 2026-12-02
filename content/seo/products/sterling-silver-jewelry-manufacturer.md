@@ -22,7 +22,7 @@ Thin bands, small hoops, fine chains and simple pendants. These are bestsellers 
 Wide cuffs, concho-inspired pendants, heavy rings and stone-set pieces. Weight and detail are checked in CAD and on the sample.
 
 ### Men's silver jewelry
-Signet rings, link chains, ID bracelets and pendants.
+Signet rings, link chains, ID bracelets and pendants. For silver cuffs, chain bracelets and ID bracelets, see our [custom bracelet manufacturer](/custom-bracelet-manufacturer) page.
 
 ### Stone-set silver
 Silver set with [semi-precious stones](/stones/semi-precious-stones), [artificial stones](/stones/artificial-stones), [precious stones](/stones/precious-stones) or [lab-grown diamonds](/stones/lab-grown-diamonds).

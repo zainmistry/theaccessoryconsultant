@@ -92,6 +92,7 @@ As a jewelry manufacturer for US brands, we also publish product guides:
 - [Sterling silver jewelry manufacturer](/sterling-silver-jewelry-manufacturer)
 - [Wholesale wedding band manufacturer for US jewelers](/wholesale-wedding-band-manufacturer)
 - [Custom earring manufacturer for US brands](/custom-earring-manufacturer)
+- [Custom bracelet manufacturer for US brands](/custom-bracelet-manufacturer)
 
 ## Materials and stones
 
