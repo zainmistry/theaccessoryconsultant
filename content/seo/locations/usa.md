@@ -13,7 +13,7 @@ If you have been searching for a "jewelry manufacturer" that will take a small f
 
 ## Who we manufacture for in the US
 
-US buyers usually fall into one of four groups. **Independent and D2C brands** selling through Shopify, Instagram and marketplaces want low minimums, consistent finish and fast reorders. **Fashion and lifestyle labels** add jewelry to apparel or accessories ranges and need pieces that match a seasonal look. **Wholesalers and retail buyers** need repeatable quality across larger runs. **Designers and bridal studios** want custom pieces built exactly to a sketch or CAD file.
+US buyers usually fall into one of four groups. **Independent and D2C brands** selling through Shopify, Instagram and marketplaces want low minimums, consistent finish and fast reorders. **Fashion and lifestyle labels** add jewelry to apparel or accessories ranges and need pieces that match a seasonal look. **Wholesalers and retail buyers** need repeatable quality across larger runs. **Designers and bridal studios** want custom pieces built exactly to a sketch or CAD file; our [bridal jewelry manufacturer](/bridal-jewelry-manufacturer) page covers engagement rings, wedding bands and bridal sets for US brands.
 
 ## How working with a Mumbai factory works
 

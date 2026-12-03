@@ -19,7 +19,7 @@ We do not publish prices, stone grades or certifications on this page. If a grad
 
 This is a B2B page for people who buy bands to resell or to stock as a house line.
 
-**Independent jewelers** who want a house band they can reorder, instead of special-ordering every width and profile. **Bridal retailers** who need comfort-fit and diamond bands in a core size run. **Wholesalers** who supply stores and need the second order to match the first. **D2C bridal brands** that sell bands online and need the sample they approved to be the sample production follows.
+**Independent jewelers** who want a house band they can reorder, instead of special-ordering every width and profile. **Bridal retailers** who need comfort-fit and diamond bands in a core size run. **Wholesalers** who supply stores and need the second order to match the first. **D2C bridal brands** that sell bands online and need the sample they approved to be the sample production follows. If you are launching engagement rings and bridal sets alongside the bands, our [custom bridal jewelry manufacturer](/bridal-jewelry-manufacturer) page covers the full bridal line.
 
 If you need a single custom ring for one customer, a local bench is the right shop. Our minimum is a production run.
 
