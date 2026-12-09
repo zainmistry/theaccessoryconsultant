@@ -884,6 +884,7 @@ const PRODUCT_PILLARS = [
   "wholesale-wedding-band-manufacturer",
   "custom-earring-manufacturer",
   "custom-bracelet-manufacturer",
+  "demi-fine-jewelry-manufacturer",
 ];
 const LOCATIONS_LASTMOD = "2026-11-04";
 
@@ -1023,7 +1024,7 @@ function productPages() {
       .replace('<article class="seo-approved">', `<section id="seo-content" aria-label="${esc(copy.h1)}"><article class="seo-approved">`)
       .replace("    </article>\n", "    </article></section>\n");
     if (!html.includes("</article></section>")) throw new Error(`seo-content wrap failed for ${pagePath}`);
-    const PRODUCT_LASTMOD = { "wholesale-wedding-band-manufacturer": "2026-11-23", "custom-earring-manufacturer": "2026-11-25", "custom-bracelet-manufacturer": "2026-12-02", "chain-necklace-manufacturer": "2026-12-02", "lab-grown-diamond-jewelry-manufacturer": "2026-11-25", "brass-fashion-jewelry-manufacturer": "2026-12-02", "sterling-silver-jewelry-manufacturer": "2026-12-02" };
+    const PRODUCT_LASTMOD = { "wholesale-wedding-band-manufacturer": "2026-11-23", "custom-earring-manufacturer": "2026-11-25", "custom-bracelet-manufacturer": "2026-12-02", "demi-fine-jewelry-manufacturer": "2026-12-09", "chain-necklace-manufacturer": "2026-12-02", "lab-grown-diamond-jewelry-manufacturer": "2026-12-09", "brass-fashion-jewelry-manufacturer": "2026-12-09", "sterling-silver-jewelry-manufacturer": "2026-12-09" };
     const lastmod = PRODUCT_LASTMOD[slug] || LOCATIONS_LASTMOD;
     return { path: pagePath, title: copy.title, description: copy.description, indexable: true, lastmod, ogType: "website", crawlableHtml: html };
   });

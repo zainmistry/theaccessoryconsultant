@@ -93,6 +93,7 @@ As a jewelry manufacturer for US brands, we also publish product guides:
 - [Wholesale wedding band manufacturer for US jewelers](/wholesale-wedding-band-manufacturer)
 - [Custom earring manufacturer for US brands](/custom-earring-manufacturer)
 - [Custom bracelet manufacturer for US brands](/custom-bracelet-manufacturer)
+- [Demi-fine jewelry manufacturer for US brands](/demi-fine-jewelry-manufacturer)
 
 ## Materials and stones
 

@@ -27,7 +27,7 @@ Many US brands search specifically for a brass jewelry manufacturer. Brass is on
 | [Gold vermeil](/jewelry/gold-vermeil) | Premium gold look on a silver base |
 | [Gold filled](/jewelry/gold-filled) | Durable gold-tone pieces for everyday wear |
 
-For colour and sparkle, choose [artificial stones](/stones/artificial-stones) or [semi-precious stones](/stones/semi-precious-stones).
+For colour and sparkle, choose [artificial stones](/stones/artificial-stones) or [semi-precious stones](/stones/semi-precious-stones). If you are moving a line up from brass into vermeil or sterling silver, see our [demi-fine jewelry manufacturer](/demi-fine-jewelry-manufacturer) page.
 
 ## What fashion brands make with us
 

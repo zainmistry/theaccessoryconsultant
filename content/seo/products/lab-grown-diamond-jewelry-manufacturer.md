@@ -35,7 +35,7 @@ Commercial terms:
 | [Sterling silver](/jewelry/silver) | Accessible diamond jewelry |
 | [Gold vermeil](/jewelry/gold-vermeil) | Gold-look diamond pieces at a lower price than solid gold |
 
-Pairing lab-grown diamonds with silver or vermeil is one way brands create an accessible diamond tier, while solid gold suits bridal and fine collections.
+Pairing lab-grown diamonds with silver or vermeil is one way brands create an accessible diamond tier, while solid gold suits bridal and fine collections. Our [demi-fine jewelry manufacturer](/demi-fine-jewelry-manufacturer) page covers that accessible tier in detail.
 
 ## What to specify for stones
 

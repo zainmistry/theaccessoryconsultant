@@ -28,7 +28,7 @@ Signet rings, link chains, ID bracelets and pendants. For silver cuffs, chain br
 Silver set with [semi-precious stones](/stones/semi-precious-stones), [artificial stones](/stones/artificial-stones), [precious stones](/stones/precious-stones) or [lab-grown diamonds](/stones/lab-grown-diamonds).
 
 ### Silver as a base for vermeil
-[Gold vermeil](/jewelry/gold-vermeil) is gold over sterling silver, letting you sell a gold look with a precious-metal base. Many brands run silver and vermeil versions of the same design. Read our [gold vermeil guide](/blogs/gold-vermeil-manufacturer-for-us-brands).
+[Gold vermeil](/jewelry/gold-vermeil) is gold over sterling silver, letting you sell a gold look with a precious-metal base. Many brands run silver and vermeil versions of the same design. Read our [gold vermeil guide](/blogs/gold-vermeil-manufacturer-for-us-brands), or see our [demi-fine jewelry manufacturer](/demi-fine-jewelry-manufacturer) page if silver and vermeil are the core of your line.
 
 ## Finishes
 
