@@ -36,7 +36,7 @@ This is a B2B page for teams that sell demi-fine jewelry under their own name an
 
 If you need one piece for one customer, a local bench jeweler is the better fit. Our minimum is a production run.
 
-Brands across the US work with us the same way. The [New York jewelry manufacturer](/custom-jewelry-manufacturer/new-york) page covers fine and demi-fine D2C brands, the [Los Angeles jewelry manufacturer](/custom-jewelry-manufacturer/los-angeles) page covers West Coast fashion and D2C labels, and the [Texas jewelry manufacturer](/custom-jewelry-manufacturer/texas) page covers boutiques and retailers across the state. The [US hub](/custom-jewelry-manufacturer-usa) lists every city we serve.
+Brands across the US work with us the same way. The [New York jewelry manufacturer](/custom-jewelry-manufacturer/new-york) page covers fine and demi-fine D2C brands, the [Los Angeles jewelry manufacturer](/custom-jewelry-manufacturer/los-angeles) page covers West Coast fashion and D2C labels, the [Las Vegas custom jewelry manufacturer](/custom-jewelry-manufacturer/las-vegas) page covers resort boutiques and JCK show buyers, and the [Texas jewelry manufacturer](/custom-jewelry-manufacturer/texas) page covers boutiques and retailers across the state. The [US hub](/custom-jewelry-manufacturer-usa) lists every city we serve.
 
 ## Demi-fine jewelry we manufacture
 

@@ -71,7 +71,7 @@ If you have designs, we work as an OEM manufacturer and produce exactly what you
 
 ## Rings for different US markets
 
-Ring demand varies across the country. [Philadelphia](/custom-jewelry-manufacturer/philadelphia) and [Salt Lake City](/custom-jewelry-manufacturer/salt-lake-city) briefs often focus on bridal. [Detroit](/custom-jewelry-manufacturer/detroit) brands ask for heavy men's rings. [Austin](/custom-jewelry-manufacturer/austin) founders test stacking sets. [New York](/custom-jewelry-manufacturer/new-york) designers bring detailed fine-jewelry CAD. Browse every market from our [US hub](/custom-jewelry-manufacturer-usa).
+Ring demand varies across the country. [Philadelphia](/custom-jewelry-manufacturer/philadelphia) and [Salt Lake City](/custom-jewelry-manufacturer/salt-lake-city) briefs often focus on bridal. [Detroit](/custom-jewelry-manufacturer/detroit) brands ask for heavy men's rings. [Austin](/custom-jewelry-manufacturer/austin) founders test stacking sets. [Las Vegas jewelry brands](/custom-jewelry-manufacturer/las-vegas) and bridal retailers order engagement rings and bands, often timed around JCK show week. [New York](/custom-jewelry-manufacturer/new-york) designers bring detailed fine-jewelry CAD. Browse every market from our [US hub](/custom-jewelry-manufacturer-usa).
 
 ## Custom ring manufacturer FAQ
 

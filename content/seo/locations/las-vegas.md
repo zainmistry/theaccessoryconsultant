@@ -1,11 +1,23 @@
-title: Custom Jewelry Manufacturer for Las Vegas Brands | TAC
-description: Jewelry manufacturer for Las Vegas retailers, resort boutiques and JCK trade-show buyers. MOQ from 50 units, about 18 days CAD to delivery.
+title: Custom Jewelry Manufacturer for Las Vegas Brands | MOQ 50
+description: Custom jewelry manufacturer for Las Vegas brands, resort boutiques & JCK buyers. MOQ from 50 units, about 18 days CAD to delivery, NDAs offered.
 ---
-# Custom jewelry manufacturer for Las Vegas brands
+# Custom jewelry manufacturer for Las Vegas brands, resort boutiques and JCK buyers
 
 Every year the jewelry trade comes to Las Vegas. JCK Las Vegas and the shows that run alongside it gather retailers, designers, wholesalers and suppliers from across the world, and for many US buyers it is the week they decide who will make next year's lines. Outside of show week, Las Vegas has its own jewelry economy too: resort and casino boutiques, wedding chapels and bridal retailers, and a fast-growing base of local brands.
 
 The Accessory Consultant is a custom jewelry manufacturer with its factory in Mumbai, India. We do not have a Las Vegas office. Our team serves Las Vegas clients, and buyers who meet suppliers in Las Vegas, remotely.
+
+## What Las Vegas jewelry buyers need from an overseas manufacturer
+
+Las Vegas buyers come in a few distinct types, and each needs something slightly different from a factory abroad. Before you choose a jewelry manufacturer, check that it can handle what your business actually sells:
+
+- **Local jewelry brands and D2C labels.** Small first runs and fast reorders. Our MOQ starts from 50 units per design, and every reorder is produced against the approved sample so the second run matches the first. If you sell gold-plated silver or vermeil, see our [demi-fine jewelry manufacturer](/demi-fine-jewelry-manufacturer) page.
+- **Resort, casino and hospitality retailers.** Pieces that visitors cannot find anywhere else. We make to your designs only, with no catalog, so a boutique or hotel shop can carry a private label line that is its own. NDAs are offered before design files are shared.
+- **Bridal retailers and wedding businesses.** Engagement rings, wedding bands and matching sets made to CAD, with natural or lab-grown diamonds. Our [bridal jewelry manufacturer](/bridal-jewelry-manufacturer) and [custom ring manufacturer](/custom-ring-manufacturer) pages cover sizing runs and settings in detail.
+- **JCK Las Vegas show attendees.** JCK, held in Las Vegas each year, is where many US retailers and brands meet suppliers and plan their next lines. What they need from an overseas manufacturer is a clear quote in USD, samples that arrive before show week, and a realistic production timeline after it: about 18 days from CAD to delivery for a typical program.
+- **Clear commercial terms.** Orders start from USD 5,000 and are priced in USD. International shipping to Las Vegas is quoted separately once the method is known.
+
+We are based in Mumbai and ship to Las Vegas; we do not have a local office or showroom. For every US market and product category we serve, see our [custom jewelry manufacturer USA](/custom-jewelry-manufacturer-usa) hub.
 
 ## Before, during and after the show
 
@@ -62,4 +74,13 @@ About 18 days for a typical program. Shipping time to Las Vegas is separate.
 ### Do you sign NDAs?
 Yes, NDAs are offered for private label and OEM programs.
 
-More: our [US hub page](/custom-jewelry-manufacturer-usa), [services](/services) and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Planning for show season?** [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).
+### Do you have a Las Vegas office or showroom?
+No. Everything is made at our factory in Mumbai, India, and we ship samples and production to your Las Vegas address. We work with Las Vegas clients remotely by email, video call and phone.
+
+### Can a resort or hotel boutique get its own private label line?
+Yes. We make to your designs only, with no catalog, so the line is exclusive to your boutique. MOQ starts from 50 units per design and NDAs are offered.
+
+### What is the minimum order value, and what currency do you quote in?
+Orders start from USD 5,000, and all pricing is in USD. Shipping to Las Vegas is quoted separately.
+
+More: our [US hub page](/custom-jewelry-manufacturer-usa), [services](/services) and [custom jewelry manufacturer guide](/blogs/custom-jewelry-manufacturer-for-us-brands). **Planning for show season?** [Get a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330).

@@ -972,7 +972,7 @@ function locationPages() {
       title: copy.title,
       description: copy.description,
       indexable: true,
-      lastmod: refreshed.has(def.path) ? "2026-11-23" : LOCATIONS_LASTMOD,
+      lastmod: def.path === "/custom-jewelry-manufacturer/las-vegas" ? "2026-12-10" : refreshed.has(def.path) ? "2026-11-23" : LOCATIONS_LASTMOD,
       ogType: "website",
       crawlableHtml: html,
     };
