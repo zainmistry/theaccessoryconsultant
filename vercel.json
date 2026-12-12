@@ -8,6 +8,21 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/custom-jewelry-manufacturer",
+      "destination": "/custom-jewelry-manufacturer-usa",
+      "statusCode": 301
+    },
+    {
+      "source": "/jewelry-manufacturer",
+      "destination": "/custom-jewelry-manufacturer-usa",
+      "statusCode": 301
+    },
+    {
+      "source": "/jewelry-manufacturer-usa",
+      "destination": "/custom-jewelry-manufacturer-usa",
+      "statusCode": 301
+    },
+    {
       "source": "/index.html",
       "destination": "https://theaccessoryconsultant.com/",
       "statusCode": 301
