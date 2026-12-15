@@ -95,10 +95,11 @@ const staticPages = [
   },
   {
     path: "/blogs",
-    title: "Jewelry Manufacturing Guides & FAQ for US Brands",
+    title: "Jewelry Manufacturing Guides & FAQ for US Jewelry Brands",
     description:
-      "Jewelry manufacturing FAQ and guides: private label, low MOQ, product development, CAD, vermeil and gold filled. Written for US brands and buyers.",
-    h1: "Industry Insights & Resources",
+      "Jewelry manufacturing guides & FAQ for US brands: private label, custom rings, earrings, bridal. MOQ 50 units per design, about 18 days CAD to delivery.",
+    h1: "Jewelry Manufacturing Guides & FAQ for US Brands",
+    lead: "Practical jewelry manufacturing guides and answers for US brands, D2C labels, and wholesale buyers planning custom or private label production.",
   },
   {
     path: "/case-studies",
@@ -265,10 +266,55 @@ servicesPage.supplement += `\n${guideListHtml(
   'New to manufacturing? Start with our <a href="/blogs/jewelry-product-development">jewelry product development guide</a>, which covers concept, sketch, CAD, sampling, materials, QC, and production scale-up.',
 )}`;
 const blogsPage = staticPages.find((page) => page.path === "/blogs");
-blogsPage.supplement = `<style>${ARTICLE_CSS}</style>\n${guideListHtml(
+// /blogs hub: intro + money-page links + guide list + FAQ (owner-confirmed facts only).
+const BLOGS_MONEY_PAGES = [
+  ["/custom-jewelry-manufacturer-usa", "Custom jewelry manufacturer for US brands"],
+  ["/custom-ring-manufacturer", "Custom ring manufacturer"],
+  ["/custom-earring-manufacturer", "Custom earring manufacturer"],
+  ["/custom-bracelet-manufacturer", "Custom bracelet manufacturer"],
+  ["/bridal-jewelry-manufacturer", "Bridal jewelry manufacturer"],
+  ["/demi-fine-jewelry-manufacturer", "Demi-fine jewelry manufacturer"],
+];
+const BLOGS_FAQ = [
+  [
+    "What is the minimum order quantity for custom jewelry?",
+    "Our MOQ starts from 50 units per design. The exact MOQ can depend on style complexity, materials, and stones, and we confirm it when quoting.",
+  ],
+  [
+    "How long does jewelry manufacturing take from CAD to delivery?",
+    "Typical CAD-to-delivery is about 18 days. Timelines depend on design complexity, materials, stones, sampling revisions, and order size.",
+  ],
+  [
+    "Do you sign NDAs for private label and OEM jewelry?",
+    "Yes. NDAs are offered for private label and OEM programs, so your designs and product plans stay confidential.",
+  ],
+  [
+    "Do you work with US jewelry brands?",
+    "Yes. We manufacture for US brands, D2C labels, and wholesale buyers from our factory in Mumbai, India.",
+  ],
+  [
+    "What jewelry can you manufacture?",
+    "We make custom rings, earrings, bracelets, bridal jewelry, and demi-fine pieces for private label, custom, and OEM programs.",
+  ],
+  [
+    "How do I get a jewelry manufacturing quote?",
+    "Send your sketches, references, or CAD files through our quote form or email hello@theaccessoryconsultant.com with your target quantities.",
+  ],
+];
+const blogsMoneyLinks = BLOGS_MONEY_PAGES.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join("");
+const blogsIntroHtml = `<section class="seo-approved" data-seo-blogs-intro="true"><h2>Jewelry manufacturing guides for US brands</h2><p>Launching or scaling a jewelry line means making decisions about materials, CAD, sampling, MOQ, timelines, and confidentiality. These jewelry manufacturing guides answer the questions US brands, D2C labels, and wholesale buyers ask most before placing a custom or private label order. Each guide explains how production works at our Mumbai factory, from first sketch and CAD through sampling, quality checks, and delivery, so you can plan your launch with fewer surprises.</p><p>Our core terms are simple: MOQ from 50 units per design, about 18 days from CAD to delivery, and NDAs offered for private label and OEM programs. Start with the guides below, read the jewelry manufacturing FAQ, or go straight to the product you want to make:</p><ul>${blogsMoneyLinks}</ul><p>Questions about your project? Email <a href="mailto:hello@theaccessoryconsultant.com">hello@theaccessoryconsultant.com</a> or <a href="/get-quote">request a quote</a>.</p></section>`;
+const blogsFaqHtml = `<section class="seo-approved" id="faq" data-seo-blogs-faq="true"><h2>Jewelry manufacturing FAQ</h2>${BLOGS_FAQ.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}</section>`;
+blogsPage.supplement = `<style>${ARTICLE_CSS}</style>\n${blogsIntroHtml}\n${guideListHtml(
   "Jewelry manufacturing guides and FAQ",
   "In-depth guides for US brands, D2C labels, and wholesale buyers. MOQ from 50 units per design, about 18 days CAD to delivery, NDAs offered for private label and OEM.",
-)}`;
+)}\n${blogsFaqHtml}`;
+blogsPage.extraGraph = [
+  {
+    "@type": "FAQPage",
+    "@id": `${ORIGIN}/blogs#faq`,
+    mainEntity: BLOGS_FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+  },
+];
 const homePage = staticPages.find((page) => page.path === "/");
 homePage.supplement = homeSeoContentHtml();
 homePage.extraGraph = [
