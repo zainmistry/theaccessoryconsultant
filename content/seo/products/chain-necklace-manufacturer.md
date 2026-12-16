@@ -15,7 +15,7 @@ The terms that apply to every necklace program:
 
 ## What we make
 
-**Pendant necklaces.** Initial, charm, coin, medallion and stone pendants. The pendant is your brand's design; we build it in CAD and pair it with a chain that suits its weight.
+**Pendant necklaces.** Initial, charm, coin, medallion and stone pendants. The pendant is your brand's design; we build it in CAD and pair it with a chain that suits its weight. Our [custom pendant manufacturer](/custom-pendant-manufacturer) page covers pendant design, bails and metals in detail.
 
 **Layering chains.** Fine chains sold alone or as layering sets, often in two or three lengths. Consistency across lengths matters when customers combine them. For matching chain, tennis and charm bracelets, see our [custom bracelet manufacturer](/custom-bracelet-manufacturer) page.
 
@@ -92,4 +92,4 @@ NDAs are offered for private label and OEM programs.
 
 ## Launch your necklace collection
 
-Send pendant designs, chain references and quantities. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). Review our [manufacturing services](/services) for the full range.
+Send pendant designs, chain references and quantities. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). Review our [manufacturing services](/services) for the full range.

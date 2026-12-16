@@ -44,7 +44,7 @@ Brands across the US work with us the same way. The [New York jewelry manufactur
 Small gold vermeil and sterling silver hoops, huggies with hinged or click closures, stud earrings and ear climbers. Closures and posts are where demi-fine earrings fail first, so they are reviewed in CAD and tested on the sample. Our [custom earring manufacturer](/custom-earring-manufacturer) page covers earring styles in more detail.
 
 ### Necklaces and pendants
-Fine layering chains, paperclip and cable chains, initial and name pendants, coins, medallions and solitaire-style pendants with a lab-grown diamond or colored stone. Chain and pendant are specified together so the weight and the bail suit each other. See our [chain and necklace manufacturer](/chain-necklace-manufacturer) page.
+Fine layering chains, paperclip and cable chains, initial and name pendants, coins, medallions and solitaire-style pendants with a lab-grown diamond or colored stone. Chain and pendant are specified together so the weight and the bail suit each other. See our [chain and necklace manufacturer](/chain-necklace-manufacturer) page, and our [custom pendant manufacturer](/custom-pendant-manufacturer) page for coin, initial and stone pendants.
 
 ### Stacking rings and signets
 Thin bands, eternity-style rings, dome rings, signets and stone-set stackers. A demi-fine ring is worn on the hand, so the inside of the band and the edges matter as much as the face. Our [custom ring manufacturer](/custom-ring-manufacturer) page explains ring sizing and design.
