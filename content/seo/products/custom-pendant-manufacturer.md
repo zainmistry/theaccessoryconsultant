@@ -44,7 +44,7 @@ Plain discs for engraving, textured coins, embossed medallions, signet-style dis
 Solitaire drops, halo pendants, bezel-set stones, cluster pendants and birthstone charms set with [lab-grown diamonds](/stones/lab-grown-diamonds), [natural diamonds](/stones/natural-diamonds), [precious stones](/stones/precious-stones), [semi-precious stones](/stones/semi-precious-stones) or [artificial stones](/stones/artificial-stones). Stone shape, size and setting style go in the brief. Our [lab-grown diamond jewelry manufacturer](/lab-grown-diamond-jewelry-manufacturer) page explains what to specify for stones.
 
 ### Charms and symbol pendants
-Hearts, stars, moons, evil eyes, zodiac signs and any symbol your brand owns. Small charms are often shared across necklaces, bracelets and earrings, so if one charm will appear in several products, say so and we build them from one CAD file. Our [custom bracelet manufacturer](/custom-bracelet-manufacturer) page covers charm bracelets.
+Hearts, stars, moons, evil eyes, zodiac signs and any symbol your brand owns. Small charms are often shared across necklaces, bracelets and earrings, so if one charm will appear in several products, say so and we build them from one CAD file. Our [custom bracelet manufacturer](/custom-bracelet-manufacturer) page covers charm bracelets, and our [custom ring manufacturer](/custom-ring-manufacturer) page covers signet and motif rings.
 
 ### Religious and cultural pendants
 Crosses, crucifixes, saint medals, hamsa, Arabic calligraphy, Om and other faith or heritage symbols. We build them only from the artwork you supply, and you check every detail on the CAD render and sample.

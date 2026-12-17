@@ -124,7 +124,7 @@ Yes. NDAs are offered for private label and OEM programs, before design files ar
 No. Sketches, reference photos or a written brief are enough. We build the CAD model and you approve it before the sample.
 
 ### Can earrings match a necklace or ring in the same collection?
-Yes. Tell us in the brief and we build the pieces from shared CAD so the collection stays consistent. Each piece is its own design for the minimum.
+Yes. Tell us in the brief and we build the pieces from shared CAD so the collection stays consistent. Each piece is its own design for the minimum. For rings, see our [custom ring manufacturer](/custom-ring-manufacturer) page.
 
 ### Where are the earrings made?
 CAD, casting and finishing are done at our factory in Mumbai, India. We do not have a US office. Samples and production ship to your address.

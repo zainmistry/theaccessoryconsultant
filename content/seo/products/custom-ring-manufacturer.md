@@ -1,7 +1,7 @@
-title: Custom Ring Manufacturer for US Jewelry Brands | TAC
-description: Custom ring manufacturer for US brands: signets, bands, stacking and engagement rings. MOQ from 50 units, about 18 days CAD to delivery.
+title: Custom Ring Manufacturer for US Brands | MOQ 50
+description: Custom ring manufacturer for US brands: signets, stacking bands, men's and engagement rings. MOQ from 50 units, about 18 days CAD to delivery.
 ---
-# Custom ring manufacturer for US brands
+# Custom ring manufacturer for US brands: signets, stacking bands and engagement rings
 
 Rings are the hardest everyday jewelry to get right. They take more wear than any other piece, they have to fit a finger precisely, and customers notice small differences in profile, comfort and finish. A ring that looks perfect in a photo can feel wrong on the hand. That is why choosing a custom ring manufacturer is less about who can cast metal and more about who can control proportion, sizing and consistency across a production run.
 
@@ -12,6 +12,20 @@ Three facts frame every ring program:
 - **MOQ from 50 units per design**
 - **About 18 days from CAD to delivery** for a typical program; international shipping to the US is separate and confirmed once the method is known
 - **NDAs offered for private label and OEM** programs
+
+## What a US ring brand needs from a custom ring manufacturer
+
+Most US brands that come to us for rings are building a line they will reorder, not buying one piece. Before you choose a custom ring manufacturer, check that the factory can handle each of these:
+
+- **Your designs, not a catalog.** We manufacture to the client's designs only. Send sketches, reference photos, a ring you own the rights to, or CAD files, and the rings are made for your brand.
+- **A size run planned inside the minimum.** MOQ is from 50 units per design, split across the US sizes you choose. Tell us the split in the brief.
+- **CAD approval before metal.** You review width, thickness, profile and stone height on the renders, ask for revisions, and approve before the sample.
+- **A physical sample sent to your US address.** Try it on and check fit, comfort, weight and finish before production.
+- **Reorders made against the approved sample**, so later runs match the first.
+- **More than one product category.** Many brands launch rings with matching [custom earrings](/custom-earring-manufacturer), [custom pendants](/custom-pendant-manufacturer) or [custom bracelets](/custom-bracelet-manufacturer). Pieces in one collection can share CAD so they stay consistent.
+- **Confidentiality.** NDAs are offered for private label and OEM programs, before design files are shared.
+
+If you are comparing factories for the first time, our guide on [how US brands work with a custom jewelry manufacturer](/blogs/custom-jewelry-manufacturer-for-us-brands) explains the private label, OEM and custom models.
 
 ## Ring types we manufacture
 
@@ -93,6 +107,15 @@ About 18 days from CAD to delivery for a typical program, plus international shi
 ### Do you sign NDAs?
 NDAs are offered for private label and OEM programs.
 
+### Do you make rings from our designs only, or sell stock rings?
+We manufacture to the client's designs only. We do not sell a catalog of stock rings. If you have a direction but no finished design, we can develop ring designs with you as an ODM partner.
+
+### Do we need finished CAD files to start a ring order?
+No. Sketches, reference photos or a ring you own the rights to are enough. We build the 3D CAD model and you approve the renders before the sample.
+
+### Where are the rings made, and do you have a US office?
+Everything is made at our factory in Mumbai, India. We have no US office; we work with US clients remotely, and samples and production ship to your US address.
+
 ## Start your ring program
 
-Send your designs, size plan and quantities and we will reply with next steps. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). You can also review our [manufacturing services](/services).
+Send your designs, size plan and quantities and we will reply with next steps. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). You can also review our [manufacturing services](/services).
