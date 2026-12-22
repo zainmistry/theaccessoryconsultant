@@ -1,11 +1,13 @@
-title: Custom Bracelet Manufacturer for US Jewelry Brands
+title: Custom Bracelet Manufacturer for US Brands | MOQ 50
 description: Custom bracelet manufacturer for US brands: chain, tennis, cuff, bangle and charm bracelets. MOQ from 50 units, about 18 days CAD to delivery, NDAs.
 ---
 # Custom bracelet manufacturer for US jewelry brands
 
+The Accessory Consultant is a custom bracelet manufacturer for US jewelry brands, D2C labels, boutiques and wholesalers. We make chain, tennis, cuff, bangle, charm and men's bracelets to your design, with an MOQ from 50 units per design and about 18 days from CAD to delivery for a typical program.
+
 Bracelets are one of the easiest jewelry categories to sell and one of the easiest to get wrong in production. A customer can see a bracelet on the wrist all day, so a clasp that opens on its own, a chain that kinks, a cuff that pinches or a tennis line with a loose stone shows up quickly in reviews and returns. Size is the other trap. A bracelet that fits one wrist slides off another, and an order that arrives in the wrong length mix is hard to sell through.
 
-The Accessory Consultant is a custom bracelet manufacturer for US jewelry brands, D2C labels, boutiques and wholesalers. CAD, casting, chain assembly and finishing happen at our factory in Mumbai, India. We do not have a US office. Samples and production ship to the address you give us.
+CAD, casting, chain assembly and finishing happen at our factory in Mumbai, India. We do not have a US office. Samples and production ship to the address you give us.
 
 Three terms apply to every bracelet program:
 
@@ -145,6 +147,9 @@ Give the finished length, including the clasp, for each size you sell, or the in
 
 ### Can a bracelet match a necklace or earrings in the same collection?
 Yes. Tell us in the brief and we build the pieces from shared CAD or the same chain so the collection stays consistent. Each piece is its own design for the minimum.
+
+### Do you make wholesale bracelets for boutiques and retailers?
+Yes, as custom production runs. You supply or approve the design, and we manufacture it from 50 units per design. We do not sell a ready-made wholesale catalog on this site.
 
 ### Where are the bracelets made?
 CAD, casting, assembly and finishing are done at our factory in Mumbai, India. We do not have a US office. Samples and production ship to your address.

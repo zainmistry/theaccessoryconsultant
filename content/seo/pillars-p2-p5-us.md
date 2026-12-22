@@ -91,7 +91,7 @@ Material choice shapes margin, customer expectation, and restock strategy. We ma
 - Silver  
 - Stainless steel  
 
-Stone options are available. Category detail lives under [Jewelry](/jewelry) and related category pages such as [Jewelry earrings](/jewelry/earrings), [Jewelry rings](/jewelry/rings), and [Jewelry necklaces](/jewelry/necklaces) as relevant to your assortment. Stone direction can be discussed against your brief.
+Stone options are available. Category detail lives under [Jewelry](/jewelry) and related category pages such as [custom earrings](/custom-earring-manufacturer), [custom rings](/custom-ring-manufacturer), and [chains and necklaces](/chain-necklace-manufacturer) as relevant to your assortment. Stone direction can be discussed against your brief.
 
 For US private label, useful framing is channel fit:
 
@@ -270,7 +270,7 @@ We manufacture in:
 - Silver  
 - Stainless steel  
 
-Stones are available. For category browsing, use [Jewelry](/jewelry) and relevant paths such as [Jewelry bracelets](/jewelry/bracelets) or [Jewelry sets](/jewelry/sets) when your OEM/ODM brief spans those categories.
+Stones are available. For category browsing, use [Jewelry](/jewelry) and relevant paths such as [custom bracelets](/custom-bracelet-manufacturer) or [Jewelry sets](/jewelry/sets) when your OEM/ODM brief spans those categories.
 
 OEM buyers should treat material callouts as part of the specification—not as optional notes. ODM buyers should state target price architecture and channel so material recommendations stay commercial. We do not invent microns, certifications, or compliance claims; if you have requirements your market demands, put them in the RFQ for an honest feasibility discussion.
 
@@ -641,7 +641,7 @@ Factories produce better models when inputs are specific. Useful inputs include:
 - Material direction (solid gold, gold filled, vermeil, plated, silver, stainless)  
 - Stone direction if stones are part of the design  
 - Target wearer profile (e.g. everyday stud vs statement cuff)  
-- Category intent—browse [Jewelry](/jewelry) and paths such as [Jewelry rings](/jewelry/rings) or [Jewelry bracelets](/jewelry/bracelets) when defining assortment  
+- Category intent—browse [Jewelry](/jewelry) and paths such as [custom rings](/custom-ring-manufacturer) or [custom bracelets](/custom-bracelet-manufacturer) when defining assortment  
 
 You do not need a perfect tech pack to start. You do need enough clarity that CAD decisions can be made without guessing brand intent.
 

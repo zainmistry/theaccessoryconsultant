@@ -101,7 +101,7 @@ US buyers often compare vermeil to neighboring tiers in the same line sheet:
 | **Silver** | Staple wholesale and brand programs |
 | **Stainless** | Durable everyday and fashion |
 
-Stones are available across relevant programs. Category pages such as [Jewelry earrings](/jewelry/earrings), [Jewelry rings](/jewelry/rings), and [Jewelry necklaces](/jewelry/necklaces) help map silhouettes to the vermeil tier you choose. State market requirements in the RFQ; do not assume marketing copy replaces a written spec.
+Stones are available across relevant programs. Category pages such as [custom earrings](/custom-earring-manufacturer), [custom rings](/custom-ring-manufacturer), and [chains and necklaces](/chain-necklace-manufacturer) help map silhouettes to the vermeil tier you choose. State market requirements in the RFQ; do not assume marketing copy replaces a written spec.
 
 ## MOQ, timelines, and planning a first vermeil capsule
 
@@ -271,7 +271,7 @@ US D2C line sheets often mix tiers. Honest planning beats forced “one material
 - **Silver** — staple programs across many price bands; see [Silver](/jewelry/silver)  
 - **Stainless** — durable everyday and fashion  
 
-Stones are available. Map silhouettes via [Jewelry](/jewelry) and category paths such as [Jewelry earrings](/jewelry/earrings) or [Jewelry necklaces](/jewelry/necklaces). Choose tier by channel and margin logic first; manufacturing follows.
+Stones are available. Map silhouettes via [Jewelry](/jewelry) and category paths such as [custom earrings](/custom-earring-manufacturer) or [chains and necklaces](/chain-necklace-manufacturer). Choose tier by channel and margin logic first; manufacturing follows.
 
 ## MOQ from 50 and ~18-day CAD-to-delivery for D2C calendars
 
@@ -437,7 +437,7 @@ US D2C brands rarely live in one metal forever. We manufacture:
 - Silver — [Silver](/jewelry/silver)  
 - Stainless steel  
 
-Stones are available. Plan silhouettes with [Jewelry](/jewelry) and category pages such as [Jewelry rings](/jewelry/rings), [Jewelry bracelets](/jewelry/bracelets), or [Jewelry sets](/jewelry/sets). Match material tier to ASP and return expectations. We do not invent microns, certifications, or prices in copy; put real requirements in the RFQ.
+Stones are available. Plan silhouettes with [Jewelry](/jewelry) and category pages such as [custom rings](/custom-ring-manufacturer), [custom bracelets](/custom-bracelet-manufacturer), or [Jewelry sets](/jewelry/sets). Match material tier to ASP and return expectations. We do not invent microns, certifications, or prices in copy; put real requirements in the RFQ.
 
 ## MOQ from 50: how D2C brands should use low commercial MOQ
 
@@ -542,7 +542,7 @@ To make restocks clean for a jewelry manufacturer relationship:
 4. Decide which SKUs graduate from test depth to deeper inventory based on sell-through.  
 5. Brief restocks as OEM-style production to locked specs when designs are stable; keep NDA in place if files remain confidential.
 
-Wholesalers later evaluating your line will ask whether you can replenish. D2C brands that treat the manufacturer as a repeatable system—not a one-time vendor—win that conversation. Category pages under [Jewelry](/jewelry) help plan which silhouettes deserve depth next, including paths such as [Jewelry earrings](/jewelry/earrings) when earrings carry your traffic.
+Wholesalers later evaluating your line will ask whether you can replenish. D2C brands that treat the manufacturer as a repeatable system—not a one-time vendor—win that conversation. Category pages under [Jewelry](/jewelry) help plan which silhouettes deserve depth next, including paths such as [custom earrings](/custom-earring-manufacturer) when earrings carry your traffic.
 
 
 ## Soft next step
@@ -653,7 +653,7 @@ Process detail: [Process](/process).
 
 Stones are available for solid gold and silver programs where the design requires them. Collection architecture tips for US brands:
 
-- Map categories intentionally—[Jewelry earrings](/jewelry/earrings), [Jewelry rings](/jewelry/rings), [Jewelry necklaces](/jewelry/necklaces), [Jewelry bracelets](/jewelry/bracelets), [Jewelry sets](/jewelry/sets)  
+- Map categories intentionally—[custom earrings](/custom-earring-manufacturer), [custom rings](/custom-ring-manufacturer), [chains and necklaces](/chain-necklace-manufacturer), [custom bracelets](/custom-bracelet-manufacturer), [Jewelry sets](/jewelry/sets)  
 - Decide which silhouettes are gold-only, silver-only, or dual-metal  
 - Keep stone language consistent with ASP and return risk  
 - Avoid launching every category in every metal on day one  
@@ -821,7 +821,7 @@ Include as much of the following as you have. Incomplete is fine if labeled inco
 - Approximate style / SKU count  
 - Whether SKUs share a design language or are unrelated one-offs  
 
-Browse category framing under [Jewelry](/jewelry) and paths such as [Jewelry earrings](/jewelry/earrings) or [Jewelry necklaces](/jewelry/necklaces) when defining scope.
+Browse category framing under [Jewelry](/jewelry) and paths such as [custom earrings](/custom-earring-manufacturer) or [chains and necklaces](/chain-necklace-manufacturer) when defining scope.
 
 ### 2) Design inputs
 - CAD files if you have them  

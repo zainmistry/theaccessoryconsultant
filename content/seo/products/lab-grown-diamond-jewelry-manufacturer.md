@@ -17,7 +17,7 @@ Commercial terms:
 
 **Engagement rings and bridal.** Solitaires, halos and three-stone designs are the largest lab-grown category. See our [bridal jewelry manufacturer](/bridal-jewelry-manufacturer) page.
 
-**Tennis bracelets and necklaces.** Line designs where stone matching and setting consistency are critical.
+**Tennis bracelets and necklaces.** Line designs where stone matching and setting consistency are critical. See our [custom bracelet manufacturer](/custom-bracelet-manufacturer) page for clasps, sizing and tennis bracelet construction.
 
 **Stud and huggie earrings.** Everyday diamond earrings are a common entry product for D2C brands. See our [custom earring manufacturer](/custom-earring-manufacturer) page for closures, sizing and earring capsules.
 
