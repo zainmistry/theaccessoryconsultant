@@ -21,6 +21,7 @@ These URLs are standalone HTML. They include the approved article (or a factual 
 - `/custom-bracelet-manufacturer`
 - `/demi-fine-jewelry-manufacturer`
 - `/custom-pendant-manufacturer`
+- `/contract-jewelry-manufacturing`
 - `/jewelry` and `/stones` (indexes of the material and stone pages that already exist)
 
 `/jewelry/earrings`, `/jewelry/rings`, `/jewelry/necklaces`, `/jewelry/bracelets`, and `/jewelry/sets` 301 to `/jewelry`. Those category URLs are not routes in the bundle. The hub does not add material claims beyond the approved copy.

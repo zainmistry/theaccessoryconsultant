@@ -81,7 +81,7 @@ Our [RFQ guide](/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us) in
 
 ## Private label rings vs ODM rings
 
-If you have designs, we work as an OEM manufacturer and produce exactly what you approve. If you have a direction but not finished designs, we can work as an ODM partner and develop ring designs with you. Our [OEM vs ODM guide](/blogs/oem-odm-jewelry-manufacturer-for-us-brands) and [private label guide](/blogs/private-label-jewelry-manufacturer-for-us-brands) explain the difference.
+If you have designs, we work as an OEM manufacturer and produce exactly what you approve. If you have a direction but not finished designs, we can work as an ODM partner and develop ring designs with you. Our [OEM vs ODM guide](/blogs/oem-odm-jewelry-manufacturer-for-us-brands) and [private label guide](/blogs/private-label-jewelry-manufacturer-for-us-brands) explain the difference. If you want ongoing production of your ring designs run after run, our [contract jewelry manufacturing](/contract-jewelry-manufacturing) page explains how US brands work with us as a jewelry production partner.
 
 ## Rings for different US markets
 

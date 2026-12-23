@@ -124,7 +124,7 @@ Most demi-fine programs we take on are private label: your design or your brief,
 
 If the design is yours, say so. If you need help turning a sketch or a mood board into a production model, say that too. NDAs are offered for private label and OEM so a signature design is not shown to anyone else. Our [private label jewelry manufacturer](/blogs/private-label-jewelry-manufacturer-for-us-brands) guide explains how private label programs run, and the [OEM and ODM jewelry manufacturer](/blogs/oem-odm-jewelry-manufacturer-for-us-brands) guide explains the difference between the two models.
 
-For reorders, keep a record of the metal, finish, stone, size and findings you actually approved, not the first reference image. That record keeps the second order matching the first.
+For reorders, keep a record of the metal, finish, stone, size and findings you actually approved, not the first reference image. That record keeps the second order matching the first. For repeat demi-fine programs, our [contract jewelry manufacturing](/contract-jewelry-manufacturing) page covers NDAs, sample sign-off and what to put in a production brief.
 
 ## What to send with your quote request
 

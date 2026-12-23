@@ -66,7 +66,7 @@ Silver pieces are priced and perceived largely by weight. If you have a target w
 
 ## Planning a silver range that grows
 
-Brands that last usually build silver ranges in layers. Start with a handful of core designs that sell all year: a band, a hoop, a chain and a pendant. Add seasonal pieces around them, then introduce vermeil versions of your bestsellers once demand is clear. Because each design has its own minimum, you can extend the range one style at a time without reordering everything. Keep your approved samples as your reference library so every new batch of a core design matches the last.
+Brands that last usually build silver ranges in layers. Start with a handful of core designs that sell all year: a band, a hoop, a chain and a pendant. Add seasonal pieces around them, then introduce vermeil versions of your bestsellers once demand is clear. Because each design has its own minimum, you can extend the range one style at a time without reordering everything. Keep your approved samples as your reference library so every new batch of a core design matches the last. Brands planning repeat silver runs can read our [contract jewelry manufacturing](/contract-jewelry-manufacturing) page for how ongoing production programs work.
 
 ## Caring for silver: tell your customers
 
