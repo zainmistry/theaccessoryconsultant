@@ -85,7 +85,7 @@ Yes. Sterling silver (925) is one of our core materials.
 Yes. Gold vermeil uses a sterling silver base, so many brands run both.
 
 ### What is the minimum per design?
-MOQ starts from 50 units per design.
+MOQ starts from 50 units per design. See our [low MOQ jewelry manufacturer guide](/blogs/low-moq-jewelry-manufacturer-for-us-startups) for how US brands structure a first capsule.
 
 ### Can you oxidise or texture silver?
 Tell us the finish you want and we will discuss it for your design. You approve it on the sample.
@@ -98,4 +98,4 @@ NDAs are offered for private label and OEM programs.
 
 ## Start your silver collection
 
-Send your designs and quantities. [Request a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). See our [manufacturing services](/services) and our [custom ring manufacturer](/custom-ring-manufacturer) page.
+Send your designs and quantities. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). See our [manufacturing services](/services) and our [custom ring manufacturer](/custom-ring-manufacturer) page.

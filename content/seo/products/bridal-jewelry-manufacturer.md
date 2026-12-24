@@ -114,4 +114,4 @@ Everything is made at our factory in Mumbai, India. We have no US office; we wor
 
 ## Build your bridal line
 
-Send your designs, stone plan and size run. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). See our full [manufacturing services](/services) and our [custom ring manufacturer](/custom-ring-manufacturer) page.
+Send your designs, stone plan and size run. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). See our full [manufacturing services](/services), our [custom ring manufacturer](/custom-ring-manufacturer) page, and our [low MOQ jewelry manufacturer guide](/blogs/low-moq-jewelry-manufacturer-for-us-startups).

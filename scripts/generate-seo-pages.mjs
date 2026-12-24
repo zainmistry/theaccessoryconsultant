@@ -793,7 +793,7 @@ function approvedPages() {
       title: pillar.metaTitle,
       description: pillar.metaDescription,
       indexable: true,
-      lastmod: isDev ? "2026-11-03" : PUBLISHED_ON,
+      lastmod: pillar.path === "/blogs/low-moq-jewelry-manufacturer-for-us-startups" ? "2026-12-24" : isDev ? "2026-11-03" : PUBLISHED_ON,
       ogType: "article",
       crawlableHtml: crawlableShell(
         { path: pillar.path, title: pillar.metaTitle, description: pillar.metaDescription },
@@ -1072,7 +1072,7 @@ function productPages() {
       .replace('<article class="seo-approved">', `<section id="seo-content" aria-label="${esc(copy.h1)}"><article class="seo-approved">`)
       .replace("    </article>\n", "    </article></section>\n");
     if (!html.includes("</article></section>")) throw new Error(`seo-content wrap failed for ${pagePath}`);
-    const PRODUCT_LASTMOD = { "contract-jewelry-manufacturing": "2026-12-23", "custom-ring-manufacturer": "2026-12-23", "wholesale-wedding-band-manufacturer": "2026-11-23", "custom-earring-manufacturer": "2026-12-22", "custom-bracelet-manufacturer": "2026-12-22", "demi-fine-jewelry-manufacturer": "2026-12-23", "custom-pendant-manufacturer": "2026-12-16", "chain-necklace-manufacturer": "2026-12-16", "lab-grown-diamond-jewelry-manufacturer": "2026-12-22", "brass-fashion-jewelry-manufacturer": "2026-12-09", "sterling-silver-jewelry-manufacturer": "2026-12-23" };
+    const PRODUCT_LASTMOD = { "contract-jewelry-manufacturing": "2026-12-23", "custom-ring-manufacturer": "2026-12-23", "wholesale-wedding-band-manufacturer": "2026-11-23", "custom-earring-manufacturer": "2026-12-22", "custom-bracelet-manufacturer": "2026-12-22", "demi-fine-jewelry-manufacturer": "2026-12-23", "custom-pendant-manufacturer": "2026-12-16", "chain-necklace-manufacturer": "2026-12-24", "lab-grown-diamond-jewelry-manufacturer": "2026-12-22", "brass-fashion-jewelry-manufacturer": "2026-12-09", "sterling-silver-jewelry-manufacturer": "2026-12-24", "bridal-jewelry-manufacturer": "2026-12-24" };
     const lastmod = PRODUCT_LASTMOD[slug] || LOCATIONS_LASTMOD;
     return { path: pagePath, title: copy.title, description: copy.description, indexable: true, lastmod, ogType: "website", crawlableHtml: html };
   });

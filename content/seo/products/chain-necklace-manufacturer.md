@@ -92,4 +92,4 @@ NDAs are offered for private label and OEM programs.
 
 ## Launch your necklace collection
 
-Send pendant designs, chain references and quantities. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). Review our [manufacturing services](/services) for the full range.
+Send pendant designs, chain references and quantities. [Request a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com) or call [+91 99879 11330](tel:+919987911330). Review our [manufacturing services](/services) for the full range, or read our [low MOQ jewelry manufacturer guide](/blogs/low-moq-jewelry-manufacturer-for-us-startups) for planning a 50-unit launch capsule.
