@@ -97,6 +97,8 @@ If the design is yours, say so. If you need help turning a sketch or a mood boar
 
 For reorders, write down the size, closure, metal and finish you actually approved, not the first reference image. That record is what keeps the second order matching the first.
 
+If you are comparing manufacturers for your wider collection, our [jewelry manufacturing partner](/jewelry-manufacturing-partner) guide explains how to evaluate suppliers, divide responsibilities, and organize reorders.
+
 ## What to send with your quote request
 
 - Earring style and size in millimeters

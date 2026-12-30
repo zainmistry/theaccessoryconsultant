@@ -112,6 +112,8 @@ If the design is yours, say so. If you need help turning a sketch or a mood boar
 
 For reorders, write down the length, clasp, metal and finish you actually approved, not the first reference image. That record keeps the second order matching the first.
 
+If you are moving bracelet production to a new supplier or establishing ongoing reorders, read our guide to choosing a [jewelry manufacturing partner](/jewelry-manufacturing-partner).
+
 ## What to send with your quote request
 
 - Bracelet style, and the length or inner diameter for each size

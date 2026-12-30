@@ -96,6 +96,7 @@ As a jewelry manufacturer for US brands, we also publish product guides:
 - [Demi-fine jewelry manufacturer for US brands](/demi-fine-jewelry-manufacturer)
 - [Custom pendant manufacturer for US brands](/custom-pendant-manufacturer)
 - [Contract jewelry manufacturing for US brands](/contract-jewelry-manufacturing)
+- [Jewelry manufacturing partner for US brands](/jewelry-manufacturing-partner)
 
 ## Materials and stones
 

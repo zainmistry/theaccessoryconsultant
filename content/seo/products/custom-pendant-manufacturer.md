@@ -125,6 +125,8 @@ Our [private label jewelry manufacturer](/blogs/private-label-jewelry-manufactur
 
 We work with US brands remotely from Mumbai, and pendant briefs often reflect local taste. Brands in [New York](/custom-jewelry-manufacturer/new-york) ask for minimal coins and solitaire drops, [Miami](/custom-jewelry-manufacturer/miami) and [Los Angeles](/custom-jewelry-manufacturer/los-angeles) labels want layering charms, and retailers across [Texas](/custom-jewelry-manufacturer/texas) stock religious medals and name pendants. The [custom jewelry manufacturer for US brands](/custom-jewelry-manufacturer-usa) hub lists every city we serve.
 
+Brands planning pendant collections alongside other jewelry can use our [jewelry manufacturing partner](/jewelry-manufacturing-partner) guide to set up a long-term production relationship.
+
 ## What to send with your quote request
 
 - Pendant type and reference images, sketches, artwork or CAD files
