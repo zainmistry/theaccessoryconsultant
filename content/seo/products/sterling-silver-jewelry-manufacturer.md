@@ -60,6 +60,8 @@ Our [solid gold and silver guide](/blogs/solid-gold-silver-custom-manufacturing-
 
 **Delivery.** Packed and shipped to your studio, store or 3PL.
 
+For a closer look at what to decide and approve at each stage of a new silver line, read our [jewelry product development guide](/blogs/jewelry-product-development).
+
 ## Briefing silver weight and thickness
 
 Silver pieces are priced and perceived largely by weight. If you have a target weight per piece, or a competitor piece you consider the right heft, tell us in the brief. We can model to a target in CAD and confirm it on the sample. Thin pieces keep prices down but can bend; heavier pieces feel premium but raise cost. Finding the balance for your price point is part of the CAD review, not something to discover after production. For rings, also confirm the band holds its shape across your size range.

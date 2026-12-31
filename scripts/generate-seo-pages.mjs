@@ -701,9 +701,9 @@ const PRODUCT_DEV = (() => {
   const faq = [...markdown.slice(faqStart).matchAll(/^### (.+)\n([^\n]+)/gm)].map((m) => [m[1].trim(), m[2].trim()]);
   return {
     path: "/blogs/jewelry-product-development",
-    metaTitle: "Jewelry Product Development: Design, CAD, Sample, Production",
+    metaTitle: "Jewelry Product Development for US Brands | MOQ 50",
     metaDescription:
-      "Jewelry product development for US brands, built to your own designs: CAD, sample, then production. MOQ from 50 units, ~18 days CAD to delivery, NDAs.",
+      "Custom jewelry product development for US brands, from CAD to production. MOQ from 50 units and NDAs offered. Get a quote for your design today.",
     h1: markdown.match(/^# (.+)$/m)[1].trim(),
     markdown,
     faq,
@@ -793,7 +793,7 @@ function approvedPages() {
       title: pillar.metaTitle,
       description: pillar.metaDescription,
       indexable: true,
-      lastmod: pillar.path === "/blogs/low-moq-jewelry-manufacturer-for-us-startups" ? "2026-12-24" : isDev ? "2026-11-03" : PUBLISHED_ON,
+      lastmod: pillar.path === "/blogs/low-moq-jewelry-manufacturer-for-us-startups" ? "2026-12-24" : isDev ? "2026-12-31" : PUBLISHED_ON,
       ogType: "article",
       crawlableHtml: crawlableShell(
         { path: pillar.path, title: pillar.metaTitle, description: pillar.metaDescription },
@@ -1073,7 +1073,7 @@ function productPages() {
       .replace('<article class="seo-approved">', `<section id="seo-content" aria-label="${esc(copy.h1)}"><article class="seo-approved">`)
       .replace("    </article>\n", "    </article></section>\n");
     if (!html.includes("</article></section>")) throw new Error(`seo-content wrap failed for ${pagePath}`);
-    const PRODUCT_LASTMOD = { "jewelry-manufacturing-partner": "2026-12-30", "contract-jewelry-manufacturing": "2026-12-23", "custom-ring-manufacturer": "2026-12-23", "wholesale-wedding-band-manufacturer": "2026-11-23", "custom-earring-manufacturer": "2026-12-30", "custom-bracelet-manufacturer": "2026-12-30", "demi-fine-jewelry-manufacturer": "2026-12-23", "custom-pendant-manufacturer": "2026-12-30", "chain-necklace-manufacturer": "2026-12-24", "lab-grown-diamond-jewelry-manufacturer": "2026-12-22", "brass-fashion-jewelry-manufacturer": "2026-12-09", "sterling-silver-jewelry-manufacturer": "2026-12-24", "bridal-jewelry-manufacturer": "2026-12-24" };
+    const PRODUCT_LASTMOD = { "jewelry-manufacturing-partner": "2026-12-30", "contract-jewelry-manufacturing": "2026-12-23", "custom-ring-manufacturer": "2026-12-31", "wholesale-wedding-band-manufacturer": "2026-11-23", "custom-earring-manufacturer": "2026-12-30", "custom-bracelet-manufacturer": "2026-12-30", "demi-fine-jewelry-manufacturer": "2026-12-23", "custom-pendant-manufacturer": "2026-12-30", "chain-necklace-manufacturer": "2026-12-31", "lab-grown-diamond-jewelry-manufacturer": "2026-12-22", "brass-fashion-jewelry-manufacturer": "2026-12-09", "sterling-silver-jewelry-manufacturer": "2026-12-31", "bridal-jewelry-manufacturer": "2026-12-24" };
     const lastmod = PRODUCT_LASTMOD[slug] || LOCATIONS_LASTMOD;
     return { path: pagePath, title: copy.title, description: copy.description, indexable: true, lastmod, ogType: "website", crawlableHtml: html };
   });

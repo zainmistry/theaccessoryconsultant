@@ -1,10 +1,10 @@
 # Jewelry Product Development for US Brands: From Concept to Production
 
-Jewelry product development is the work between an idea and a finished, repeatable product. It covers the concept, the sketch, the CAD model, the physical sample, the material and finish choice, quality checks, and the move into a production run. For a US brand, a D2C label, or a wholesale buyer, getting this stage right decides whether a design sells well or turns into returns and reorders that do not match.
+Jewelry product development turns a jewelry idea into a finished, repeatable product by moving from concept and sketch to CAD, a physical sample, and then production. The brand approves the design, materials, and sample before the factory makes the full run, which helps each piece and each reorder match. This guide explains what US brands, D2C labels, and wholesale buyers need to prepare and approve along the way.
 
 The Accessory Consultant develops and manufactures jewelry for US brands from our factory in Mumbai. MOQ starts from 50 units per design. Typical CAD-to-delivery is about 18 days. NDAs are offered for private label and OEM programs. This guide walks through each step so you know what to prepare, what to approve, and where decisions get expensive to change.
 
-If you already have designs ready, go straight to [Services](/services) or [Get a quote](/get-quote).
+If you already have designs ready, go straight to [Services](/services) or [Get a quote](/get-quote). To compare suppliers, see how our [custom jewelry manufacturer for US brands](/custom-jewelry-manufacturer-usa) works with your own designs.
 
 ## What jewelry product development means
 
@@ -40,6 +40,8 @@ Every program starts with a brief. The brief does not need to be polished. It ne
 - The material direction and any stone direction
 - The quantity you expect per design and per color
 - Your target launch window
+
+For category-specific preparation, see what to include when working with a [custom ring manufacturer](/custom-ring-manufacturer) or a [custom pendant manufacturer](/custom-pendant-manufacturer).
 
 Be honest about what is fixed and what is open. If the silhouette is fixed but the finish is open, say so. That keeps the development rounds focused.
 
@@ -108,6 +110,8 @@ Once the sample is approved, the design moves into production. MOQ starts from 5
 
 When a design sells, reorders follow the same approved sample and spec. That is what keeps the product consistent across runs. If you plan to scale, tell us your expected reorder pattern early so the program can be planned around it. If you want a long-term contract manufacturing setup, see how US brands work with a [custom jewelry manufacturer as a production partner](/blogs/custom-jewelry-manufacturer-for-us-brands). Our [low MOQ guide](/blogs/low-moq-jewelry-manufacturer-for-us-startups) covers how to plan a first order.
 
+For ongoing production and reorders under an agreed specification, learn about our [contract jewelry manufacturing](/contract-jewelry-manufacturing) service.
+
 ## Confidentiality during development
 
 Development means sharing unreleased designs. NDAs are offered for private label and OEM programs. Ask for one at the quote stage, before sensitive files move. Read more about [private label jewelry manufacturing](/blogs/private-label-jewelry-manufacturer-for-us-brands) and [OEM and ODM programs](/blogs/oem-odm-jewelry-manufacturer-for-us-brands).
@@ -120,7 +124,7 @@ Development means sharing unreleased designs. NDAs are offered for private label
 4. Name your delivery destination so shipping can be scoped separately.
 5. Ask for an NDA if the designs are confidential.
 
-Send it through [Get a quote](/get-quote), email [info@theaccessoryconsultant.com](mailto:info@theaccessoryconsultant.com), or call [+91 99879 11330](tel:+919987911330). Our [RFQ guide](/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us) explains what to include. You can also see how other programs ran in our [case studies](/case-studies).
+Send it through [Get a quote](/get-quote), email [hello@theaccessoryconsultant.com](mailto:hello@theaccessoryconsultant.com), or call [+91 99879 11330](tel:+919987911330). Our [RFQ guide](/blogs/how-to-get-a-jewelry-manufacturing-quote-rfq-guide-us) explains what to include. You can also see how other programs ran in our [case studies](/case-studies).
 
 ## Jewelry product development FAQ
 
@@ -147,3 +151,12 @@ Yes. Orders start from USD 5,000, with MOQ from 50 units per design. We manufact
 
 ### Which materials can I develop in?
 Solid gold, sterling silver, gold vermeil, gold filled, gold plated, and stainless steel, with natural diamonds, lab-grown diamonds, precious, semi-precious, and artificial stone options.
+
+### Can a US brand develop jewelry with a factory in Mumbai?
+Yes. The Accessory Consultant develops and manufactures jewelry for US brands from its factory in Mumbai. Every piece is made to the brand's own design, starting from sketches, reference photos, or CAD files.
+
+### When should I approve changes to a jewelry design?
+Approve changes during CAD review and sampling, before the design moves into production. CAD changes are made before any metal is used, and you can request a revised sample if something needs adjusting. The approved sample becomes the reference for production.
+
+### Can I launch a first collection without ordering a large production run?
+Yes. MOQ starts from 50 units per design, so a new brand can plan a first capsule collection. Your brief should state the quantity you expect for each design and each color.

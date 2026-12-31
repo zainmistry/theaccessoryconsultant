@@ -60,6 +60,8 @@ Stones for pendants include [natural diamonds](/stones/natural-diamonds), [lab-g
 
 Most necklace problems we see in briefs from brands switching suppliers fall into a few patterns. A pendant that is too heavy for its chain flips over or pulls the chain into a V. A bail that is too small will not let the pendant move, so it sits crooked. Layering sets in different lengths that were made at different times do not match in colour. Clasps that are too small for adult fingers frustrate customers and drive returns. Each of these is cheap to fix at CAD or sample stage and expensive to fix after a full production run, which is why we ask you to wear the sample for a day before approving it.
 
+Brands developing pendants and chains alongside other jewelry can follow our [jewelry product development guide](/blogs/jewelry-product-development), which covers the path from concept and CAD to sampling and production.
+
 ## Personalised and initial necklaces
 
 Initial and name necklaces are popular in D2C. If personalisation is part of your offer, tell us how it will work. A fixed set of initials can be produced as separate designs; fully custom names follow a different model. We will discuss what fits your quantities.
